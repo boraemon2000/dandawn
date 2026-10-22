@@ -335,16 +335,111 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       display: none;
       z-index: 9999;
     }
+
+    /* Password Auth Gate Modal */
+    #auth-gate-modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(11, 15, 23, 0.96);
+      backdrop-filter: blur(12px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 100000;
+      padding: 16px;
+    }
+    .auth-card {
+      background: #151d2a;
+      border: 1px solid var(--accent-gold);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(245, 158, 11, 0.15);
+      border-radius: 16px;
+      width: 100%;
+      max-width: 440px;
+      padding: 32px 28px;
+      text-align: center;
+      animation: authPop 0.25s ease-out;
+    }
+    @keyframes authPop {
+      from { transform: scale(0.95); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+    .auth-input {
+      width: 100%;
+      background: #0b0f17;
+      border: 1px solid #334155;
+      color: #fff;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 15px;
+      margin-top: 16px;
+      margin-bottom: 12px;
+      text-align: center;
+      letter-spacing: 2px;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .auth-input:focus {
+      border-color: var(--accent-gold);
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.25);
+    }
+    .auth-btn {
+      width: 100%;
+      background: linear-gradient(135deg, #e11d48, #be123c);
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: filter 0.15s, transform 0.1s;
+    }
+    .auth-btn:hover { filter: brightness(1.15); }
+    .auth-btn:active { transform: scale(0.98); }
+    .auth-error {
+      color: #fda4af;
+      font-size: 12.5px;
+      margin-top: 10px;
+      display: none;
+    }
   </style>
 </head>
 <body>
 
+  <!-- Password Gate Overlay -->
+  <div id="auth-gate-modal">
+    <div class="auth-card">
+      <div style="font-size:38px;margin-bottom:8px;">🔒</div>
+      <span class="badge gold" style="font-size:11px;padding:3px 10px;">仲間内・関係者限定アクセス</span>
+      <h2 style="font-size:20px;font-weight:800;color:#fff;margin:12px 0 6px 0;">『だんドーン』統合分析データベース</h2>
+      <p style="font-size:12.5px;color:#94a3b8;line-height:1.5;">
+        本ツールは閲覧用の合言葉（パスワード）が設定されています。<br>共有された合言葉を入力して入館してください。
+      </p>
+      <form onsubmit="handleAuthSubmit(event)">
+        <input type="password" id="auth-pwd-input" class="auth-input" placeholder="合言葉を入力" autofocus autocomplete="current-password" />
+        <button type="submit" class="auth-btn">認証して入館する ➔</button>
+      </form>
+      <div id="auth-error" class="auth-error">❌ 合言葉が違います。もう一度お確かめください。</div>
+      <div style="font-size:11px;color:#64748b;margin-top:16px;">
+        ※一度認証に成功すると、次回以降はこのブラウザで自動入館できます。
+      </div>
+    </div>
+  </div>
+
   <header class="hero">
     <div class="hero-inner">
-      <div class="badge-row">
-        <span class="badge">2023年6月連載開始〜最新話（全175週）完全網羅</span>
-        <span class="badge gold">1レコード＝1言及元（媒体別・URL・日付・属性・ポジネガ厳密管理）</span>
-        <span class="badge emerald">週次・時期別「熱量＆休載」可視化タイムライン搭載</span>
+      <div class="badge-row" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <span class="badge">2023年6月連載開始〜最新話（全175週）完全網羅</span>
+          <span class="badge gold">1レコード＝1言及元（媒体別・URL・日付・属性・ポジネガ厳密管理）</span>
+          <span class="badge emerald">週次・時期別「熱量＆休載」可視化タイムライン搭載</span>
+        </div>
+        <button onclick="lockDashboard()" style="background:#1e293b;color:#94a3b8;border:1px solid #334155;padding:4px 10px;border-radius:6px;font-size:11.5px;cursor:pointer;display:inline-flex;align-items:center;gap:4px;" title="画面をロックしてパスワード入力画面に戻ります">
+          🔒 再ロック
+        </button>
       </div>
       <h1>『だんドーン』徹底調査・言及エビデンス＆週次熱量データベース v3.0</h1>
       <p class="subtitle">
@@ -1914,7 +2009,69 @@ python3 scripts/update_pipeline.py --fetch-web --export-llm-compact</pre>
       }
     }
 
+    // Password Authentication Gate Logic (SHA-256)
+    const AUTH_HASH = "35530f407f52205d37026db2711c4c0c87528443397434372cab4918d6d51e77";
+    const AUTH_STORAGE_KEY = "dandawn_gate_token";
+
+    async function sha256(str) {
+      const buffer = new TextEncoder().encode(str);
+      const digest = await crypto.subtle.digest("SHA-256", buffer);
+      return Array.from(new Uint8Array(digest))
+        .map(b => b.toString(16).padStart(2, "0"))
+        .join("");
+    }
+
+    function checkAuthOnLoad() {
+      try {
+        const saved = localStorage.getItem(AUTH_STORAGE_KEY);
+        if (saved === AUTH_HASH) {
+          const modal = document.getElementById("auth-gate-modal");
+          if (modal) modal.style.display = "none";
+        }
+      } catch (e) {
+        console.warn("localStorage check error:", e);
+      }
+    }
+
+    async function handleAuthSubmit(e) {
+      if (e) e.preventDefault();
+      const input = document.getElementById("auth-pwd-input");
+      const err = document.getElementById("auth-error");
+      const pwd = (input ? input.value : "").trim();
+      if (!pwd) return;
+
+      const hash = await sha256(pwd);
+      if (hash === AUTH_HASH) {
+        try {
+          localStorage.setItem(AUTH_STORAGE_KEY, hash);
+        } catch (e) {}
+        const modal = document.getElementById("auth-gate-modal");
+        if (modal) modal.style.display = "none";
+        if (err) err.style.display = "none";
+      } else {
+        if (err) err.style.display = "block";
+        if (input) {
+          input.value = "";
+          input.focus();
+        }
+      }
+    }
+
+    function lockDashboard() {
+      try {
+        localStorage.removeItem(AUTH_STORAGE_KEY);
+      } catch (e) {}
+      const modal = document.getElementById("auth-gate-modal");
+      const input = document.getElementById("auth-pwd-input");
+      const err = document.getElementById("auth-error");
+      if (err) err.style.display = "none";
+      if (input) input.value = "";
+      if (modal) modal.style.display = "flex";
+      setTimeout(() => { if (input) input.focus(); }, 100);
+    }
+
     // Initialize
+    checkAuthOnLoad();
     renderHeatDashboard();
     renderReaderPersonas();
     renderMentions();
