@@ -1,0 +1,72 @@
+[
+  {
+    "platform_id": "PLAT-01",
+    "platform_name": "Amazon.co.jp",
+    "rating_score": "★4.6 〜 4.8 / 5.0",
+    "numeric_score": 4.7,
+    "review_volume": "非常に多い（各巻数百件規模）",
+    "main_audience": "『ハコヅメ』からの作者買い層・歴史ファン・ビジネスパーソン",
+    "summary_trend": "『ハコヅメ』作者の新作としての信頼感が絶大。「幕末の複雑な政治情勢が、現代的なワードセンスと実務者目線でスルスル頭に入る」「1冊読むのに通常の漫画の数倍時間がかかる情報量と密度」と単行本の満足度が極めて高い。",
+    "source_url": "https://www.amazon.co.jp/"
+  },
+  {
+    "platform_id": "PLAT-02",
+    "platform_name": "読書メーター",
+    "rating_score": "高評価・長文考察多数",
+    "numeric_score": 4.6,
+    "review_volume": "1巻〜12巻まで各巻多数のネタバレ・史実考察レビュー",
+    "main_audience": "活字・歴史小説ファン、コアな漫画読み",
+    "summary_trend": "史実との比較やストーリー構造への踏み込んだ考察が目立つ。「薩摩藩の視点から描かれる安政の大獄、桜田門外の変、寺田屋事件、生麦事件、薩英戦争が非常に新鮮」「巻を追うごとに不穏さと血生臭さが増し、一橋慶喜や人斬りたちの恐ろしさに戦慄する」。",
+    "source_url": "https://bookmeter.com/books/21591876"
+  },
+  {
+    "platform_id": "PLAT-03",
+    "platform_name": "コミックシーモア",
+    "rating_score": "★4.6 〜 4.7 / 5.0",
+    "numeric_score": 4.65,
+    "review_volume": "電子書店トップクラスのレビュー数",
+    "main_audience": "幅広い電子コミック読者層（女性読者・歴史初心者含む）",
+    "summary_trend": "「ゴリゴリの薩摩弁の臨場感がクセになる」「ギャグで笑わせておいて、次のページで『ドーン』とシリアスに突き落とされる緩急が凄い」。1巻無料キャンペーン等から入ったライト層が「幕末に初めてハマった」と絶賛する声が多数。",
+    "source_url": "https://www.cmoa.jp/title/customer_review/title_id/278583/"
+  },
+  {
+    "platform_id": "PLAT-04",
+    "platform_name": "ブックライブ (BookLive!)",
+    "rating_score": "★4.6 〜 4.7 / 5.0",
+    "numeric_score": 4.65,
+    "review_volume": "非常に多い",
+    "main_audience": "青年漫画ファン・ドラマ好き層",
+    "summary_trend": "「大河ドラマを見ているようなワクワク感」「歴史の授業で挫折した人こそ読むべき」。腹黒くキレる川路×ピュアで空気を読まない怪物・西郷のバディ造形への好感度が非常に高い。",
+    "source_url": "https://booklive.jp/"
+  },
+  {
+    "platform_id": "PLAT-05",
+    "platform_name": "ブクログ (Booklog)",
+    "rating_score": "★4.2 〜 4.6 / 5.0",
+    "numeric_score": 4.45,
+    "review_volume": "中〜多（分析的レビュー中心）",
+    "main_audience": "読書家・社会派テーマ好き",
+    "summary_trend": "「作者の綿密なリサーチと、元警察官ならではの組織論・諜報戦のリアリティが光る」と分析的なレビューが多い。川路の島津斉彬への重すぎる愛と、大久保の胃痛ぶりに共感する声が目立つ。",
+    "source_url": "https://booklog.jp/"
+  },
+  {
+    "platform_id": "PLAT-06",
+    "platform_name": "めちゃコミック",
+    "rating_score": "★4.5以上 / 5.0",
+    "numeric_score": 4.55,
+    "review_volume": "多い（話読み・巻読み双方）",
+    "main_audience": "ライト層・スマホ漫画読者",
+    "summary_trend": "「幕末は複雑で重くて血生臭くて苦手だったが、言葉選びと絵のテンポでめちゃくちゃ面白い」「新選組や龍馬ではなく、薩摩の実務方・警察の父に焦点を当てたのが大正解」。",
+    "source_url": "https://mechacomic.jp/books/188620/reviews?sort=helpful"
+  },
+  {
+    "platform_id": "PLAT-07",
+    "platform_name": "まんが王国 / 楽天ブックス",
+    "rating_score": "★4.5 〜 4.8 / 5.0",
+    "numeric_score": 4.65,
+    "review_volume": "多い",
+    "main_audience": "青年誌読者・単行本購入層",
+    "summary_trend": "「買って損なし」「歴史の裏方で書類を書き、汚れ仕事を片付けるお仕事漫画として最高峰」と高評価。",
+    "source_url": "https://books.rakuten.co.jp/"
+  }
+]

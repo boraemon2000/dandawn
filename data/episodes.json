@@ -1,0 +1,884 @@
+[
+  {
+    "ep_num": 1,
+    "episode_label": "第一話",
+    "subtitle": "照国の待望",
+    "volume": "第1巻",
+    "historical_context": "大政奉還（冒頭）・川路正之進の抜擢"
+  },
+  {
+    "ep_num": 2,
+    "episode_label": "第二話",
+    "subtitle": "命運分ける才能",
+    "volume": "第1巻",
+    "historical_context": "島津斉彬のお庭方就任・西郷吉之助との出会い"
+  },
+  {
+    "ep_num": 3,
+    "episode_label": "第三話",
+    "subtitle": "はじめてのおつかい",
+    "volume": "第1巻",
+    "historical_context": "黒船来航・江戸への情報収集任務"
+  },
+  {
+    "ep_num": 4,
+    "episode_label": "第四話",
+    "subtitle": "大奥の挿し木",
+    "volume": "第1巻",
+    "historical_context": "篤姫の大奥入り工作"
+  },
+  {
+    "ep_num": 5,
+    "episode_label": "第五話",
+    "subtitle": "盗れたはずの遺恨",
+    "volume": "第1巻",
+    "historical_context": "江戸での諜報戦"
+  },
+  {
+    "ep_num": 6,
+    "episode_label": "第六話",
+    "subtitle": "芋侍の江戸わずらい",
+    "volume": "第1巻",
+    "historical_context": "薩摩藩士の江戸暮らしと脚気騒動"
+  },
+  {
+    "ep_num": 7,
+    "episode_label": "第七話",
+    "subtitle": "今日も男と女がすれ違う",
+    "volume": "第1巻",
+    "historical_context": "幕末江戸の人間模様"
+  },
+  {
+    "ep_num": 8,
+    "episode_label": "第八話",
+    "subtitle": "うちの殿が一番",
+    "volume": "第2巻",
+    "historical_context": "将軍継嗣問題（一橋派vs南紀派）"
+  },
+  {
+    "ep_num": 9,
+    "episode_label": "第九話",
+    "subtitle": "西郷どんの涙",
+    "volume": "第2巻",
+    "historical_context": "西郷の奔走と挫折"
+  },
+  {
+    "ep_num": 10,
+    "episode_label": "第十話",
+    "subtitle": "さあ行こうファーイースト",
+    "volume": "第2巻",
+    "historical_context": "日米修好通商条約と国際情勢"
+  },
+  {
+    "ep_num": 11,
+    "episode_label": "第十一話",
+    "subtitle": "早世の名宰相",
+    "volume": "第2巻",
+    "historical_context": "島津斉彬の急逝"
+  },
+  {
+    "ep_num": 12,
+    "episode_label": "第十二話",
+    "subtitle": "雲なき明日へ",
+    "volume": "第2巻",
+    "historical_context": "斉彬死後の薩摩藩の動揺"
+  },
+  {
+    "ep_num": 13,
+    "episode_label": "第十三話",
+    "subtitle": "薩摩の風雲",
+    "volume": "第2巻",
+    "historical_context": "戊午の密勅と京都情勢"
+  },
+  {
+    "ep_num": 14,
+    "episode_label": "第十四話",
+    "subtitle": "勅（ちょく）を追え！ with恋の探訪記",
+    "volume": "第2巻",
+    "historical_context": "密勅を巡る追跡劇"
+  },
+  {
+    "ep_num": 15,
+    "episode_label": "第十五話",
+    "subtitle": "急転直下の帰郷",
+    "volume": "第2巻",
+    "historical_context": "安政の大獄の始まりと薩摩帰還"
+  },
+  {
+    "ep_num": 16,
+    "episode_label": "第十六話",
+    "subtitle": "伏魔殿の足音",
+    "volume": "第2巻",
+    "historical_context": "井伊直弼と多賀者の接近"
+  },
+  {
+    "ep_num": 17,
+    "episode_label": "第十七話",
+    "subtitle": "人を繋ぎ止める本質",
+    "volume": "第3巻",
+    "historical_context": "西郷吉之助と僧・月照の保護"
+  },
+  {
+    "ep_num": 18,
+    "episode_label": "第十八話",
+    "subtitle": "コスプレ逃避行",
+    "volume": "第3巻",
+    "historical_context": "多賀者の追撃からの逃避行"
+  },
+  {
+    "ep_num": 19,
+    "episode_label": "第十九話",
+    "subtitle": "不名誉で不衛生で不適切な一日",
+    "volume": "第3巻",
+    "historical_context": "川路たちの泥臭い護衛戦"
+  },
+  {
+    "ep_num": 20,
+    "episode_label": "第二十話",
+    "subtitle": "月夜の謀",
+    "volume": "第3巻",
+    "historical_context": "錦江湾での西郷と月照の入水"
+  },
+  {
+    "ep_num": 21,
+    "episode_label": "第二十一話",
+    "subtitle": "チェスト侍",
+    "volume": "第3巻",
+    "historical_context": "薩摩藩士たちの怒りと多賀者との交戦"
+  },
+  {
+    "ep_num": 22,
+    "episode_label": "第二十二話",
+    "subtitle": "役者はそろった",
+    "volume": "第3巻",
+    "historical_context": "桜田門外の変への準備"
+  },
+  {
+    "ep_num": 23,
+    "episode_label": "第二十三話",
+    "subtitle": "圧縮上死点",
+    "volume": "第3巻",
+    "historical_context": "水戸浪士・有村次左衛門の決起前夜"
+  },
+  {
+    "ep_num": 24,
+    "episode_label": "第二十四話",
+    "subtitle": "泣こよかひっ飛ぶ男の名",
+    "volume": "第3巻",
+    "historical_context": "西郷（菊池源吾）の奄美大島潜居"
+  },
+  {
+    "ep_num": 25,
+    "episode_label": "第二十五話",
+    "subtitle": "川を下って見えた景色",
+    "volume": "第3巻",
+    "historical_context": "大久保正助の決意と江戸への視線"
+  },
+  {
+    "ep_num": 26,
+    "episode_label": "第二十六話",
+    "subtitle": "日月よ止まれ",
+    "volume": "第4巻",
+    "historical_context": "安政7年3月3日・桜田門外の変直前"
+  },
+  {
+    "ep_num": 27,
+    "episode_label": "第二十七話",
+    "subtitle": "桜田門外の変開始",
+    "volume": "第4巻",
+    "historical_context": "桜田門外の変・銃声（だんドーン）"
+  },
+  {
+    "ep_num": 28,
+    "episode_label": "第二十八話",
+    "subtitle": "桜田門外の血戦",
+    "volume": "第4巻",
+    "historical_context": "雪中の死闘・有村次左衛門の突撃"
+  },
+  {
+    "ep_num": 29,
+    "episode_label": "第二十九話",
+    "subtitle": "桜田門外の悲劇",
+    "volume": "第4巻",
+    "historical_context": "井伊直弼の首級と有村の最期"
+  },
+  {
+    "ep_num": 30,
+    "episode_label": "第三十話",
+    "subtitle": "慕い偲ぶ思い人",
+    "volume": "第4巻",
+    "historical_context": "井伊を失ったタカ（多賀者）の慟哭"
+  },
+  {
+    "ep_num": 31,
+    "episode_label": "第三十一話",
+    "subtitle": "薩摩の腹の内",
+    "volume": "第4巻",
+    "historical_context": "大久保の目の光が消える瞬間・久光への接近"
+  },
+  {
+    "ep_num": 32,
+    "episode_label": "第三十二話",
+    "subtitle": "雪を背負う一本松",
+    "volume": "第4巻",
+    "historical_context": "桜田門外の変後の幕府と薩摩"
+  },
+  {
+    "ep_num": 33,
+    "episode_label": "第三十三話",
+    "subtitle": "お利口さん太郎",
+    "volume": "第4巻",
+    "historical_context": "川路の新たな任務"
+  },
+  {
+    "ep_num": 34,
+    "episode_label": "第三十四話",
+    "subtitle": "さらば薩摩、さらば髪",
+    "volume": "第4巻",
+    "historical_context": "潜入任務への出発"
+  },
+  {
+    "ep_num": 35,
+    "episode_label": "第三十五話",
+    "subtitle": "吉野山の半次郎",
+    "volume": "第4巻",
+    "historical_context": "中村半次郎（のちの桐野利秋）初登場"
+  },
+  {
+    "ep_num": 36,
+    "episode_label": "第三十六話",
+    "subtitle": "珍貨を運ぶ珍道中",
+    "volume": "第5巻",
+    "historical_context": "川路×半次郎の九州横断金塊運搬ミッション開始"
+  },
+  {
+    "ep_num": 37,
+    "episode_label": "第三十七話",
+    "subtitle": "本当にあったエモい話",
+    "volume": "第5巻",
+    "historical_context": "九州横断道中の絆"
+  },
+  {
+    "ep_num": 38,
+    "episode_label": "第三十八話",
+    "subtitle": "バレてはイケない金塊と気遣い",
+    "volume": "第5巻",
+    "historical_context": "密偵・盗賊への警戒と二人の掛け合い"
+  },
+  {
+    "ep_num": 39,
+    "episode_label": "第三十九話",
+    "subtitle": "薩摩藩士、異世界紀行密書ン！",
+    "volume": "第5巻",
+    "historical_context": "他藩領内でのカルチャーショックと諜報"
+  },
+  {
+    "ep_num": 40,
+    "episode_label": "第四十話",
+    "subtitle": "薩摩を癒す湯の花",
+    "volume": "第5巻",
+    "historical_context": "温泉宿での休息と暗闘"
+  },
+  {
+    "ep_num": 41,
+    "episode_label": "第四十一話",
+    "subtitle": "疑念を抱け",
+    "volume": "第5巻",
+    "historical_context": "策士・清河八郎との遭遇"
+  },
+  {
+    "ep_num": 42,
+    "episode_label": "第四十二話",
+    "subtitle": "いでよ長州藩",
+    "volume": "第5巻",
+    "historical_context": "下関到着・長州藩との接触"
+  },
+  {
+    "ep_num": 43,
+    "episode_label": "第四十三話",
+    "subtitle": "意地の汚さ日の本一！",
+    "volume": "第5巻",
+    "historical_context": "ミッション完了と幕末のうねり"
+  },
+  {
+    "ep_num": 43.5,
+    "episode_label": "番外長州編",
+    "subtitle": "番外長州編（松下村塾と吉田松陰）",
+    "volume": "第5巻",
+    "historical_context": "吉田松陰の狂気的カリスマと高杉・久坂・桂・伊藤"
+  },
+  {
+    "ep_num": 44,
+    "episode_label": "第四十四話",
+    "subtitle": "帰還でごわす",
+    "volume": "第6巻",
+    "historical_context": "西郷吉之助の奄美大島からの召還"
+  },
+  {
+    "ep_num": 45,
+    "episode_label": "第四十五話",
+    "subtitle": "率兵上京開始",
+    "volume": "第6巻",
+    "historical_context": "島津久光の一千人率兵上京"
+  },
+  {
+    "ep_num": 46,
+    "episode_label": "第四十六話",
+    "subtitle": "掟破りの西郷どん",
+    "volume": "第6巻",
+    "historical_context": "西郷の命令違反と久光の激怒"
+  },
+  {
+    "ep_num": 47,
+    "episode_label": "第四十七話",
+    "subtitle": "斬るは一世の一里塚",
+    "volume": "第6巻",
+    "historical_context": "人斬り・田中新兵衛の登場"
+  },
+  {
+    "ep_num": 48,
+    "episode_label": "第四十八話",
+    "subtitle": "その涙は思い出の味",
+    "volume": "第6巻",
+    "historical_context": "西郷の徳之島・沖永良部島への再配流"
+  },
+  {
+    "ep_num": 49,
+    "episode_label": "第四十九話",
+    "subtitle": "思わぬ再会",
+    "volume": "第6巻",
+    "historical_context": "大坂・京都に集結する志士たち"
+  },
+  {
+    "ep_num": 50,
+    "episode_label": "第五十話",
+    "subtitle": "着地点が見つからない",
+    "volume": "第6巻",
+    "historical_context": "大坂薩摩藩蔵屋敷での離間工作"
+  },
+  {
+    "ep_num": 51,
+    "episode_label": "第五十一話",
+    "subtitle": "ビフォアーナイトメア",
+    "volume": "第6巻",
+    "historical_context": "伏見・寺田屋事件の前夜"
+  },
+  {
+    "ep_num": 52,
+    "episode_label": "第五十二話",
+    "subtitle": "敵は寺田屋になし",
+    "volume": "第7巻",
+    "historical_context": "有馬新七ら急進派と鎮撫使の苦悩"
+  },
+  {
+    "ep_num": 53,
+    "episode_label": "第五十三話",
+    "subtitle": "轟く謀",
+    "volume": "第7巻",
+    "historical_context": "寺田屋の裏で蠢く多賀者の謀略"
+  },
+  {
+    "ep_num": 54,
+    "episode_label": "第五十四話",
+    "subtitle": "永年の呪い",
+    "volume": "第7巻",
+    "historical_context": "斉彬の遺志という呪縛"
+  },
+  {
+    "ep_num": 55,
+    "episode_label": "第五十五話",
+    "subtitle": "寺田屋事件",
+    "volume": "第7巻",
+    "historical_context": "文久2年4月23日・伏見寺田屋での同士討ち"
+  },
+  {
+    "ep_num": 56,
+    "episode_label": "第五十六話",
+    "subtitle": "薩摩を怒らす起爆剤",
+    "volume": "第7巻",
+    "historical_context": "寺田屋事件後の衝撃と余波"
+  },
+  {
+    "ep_num": 57,
+    "episode_label": "第五十七話",
+    "subtitle": "薩州、禁忌を犯す",
+    "volume": "第7巻",
+    "historical_context": "久光一行の勅使奉戴と江戸下向"
+  },
+  {
+    "ep_num": 58,
+    "episode_label": "第五十八話",
+    "subtitle": "狙うべき次の首",
+    "volume": "第7巻",
+    "historical_context": "京都での不穏な空気"
+  },
+  {
+    "ep_num": 59,
+    "episode_label": "第五十九話",
+    "subtitle": "怒りを積む積む！",
+    "volume": "第7巻",
+    "historical_context": "江戸での幕政改革要求と生麦村への帰途"
+  },
+  {
+    "ep_num": 60,
+    "episode_label": "第六十話",
+    "subtitle": "白々しい大根侍役者",
+    "volume": "第8巻",
+    "historical_context": "島田左近暗殺と生麦事件直前"
+  },
+  {
+    "ep_num": 61,
+    "episode_label": "第六十一話",
+    "subtitle": "生麦事件",
+    "volume": "第8巻",
+    "historical_context": "文久2年8月21日・武蔵国生麦村での英国人殺傷事件"
+  },
+  {
+    "ep_num": 62,
+    "episode_label": "第六十二話",
+    "subtitle": "西から聞こえる地鳴り",
+    "volume": "第8巻",
+    "historical_context": "生麦事件の外交問題化と小松・大久保の苦悩"
+  },
+  {
+    "ep_num": 63,
+    "episode_label": "第六十三話",
+    "subtitle": "この刃の鋒に",
+    "volume": "第8巻",
+    "historical_context": "京都での天誅ブーム本格化"
+  },
+  {
+    "ep_num": 64,
+    "episode_label": "第六十四話",
+    "subtitle": "薩摩のカワセミ",
+    "volume": "第8巻",
+    "historical_context": "川路の諜報活動と薩摩の備え"
+  },
+  {
+    "ep_num": 65,
+    "episode_label": "第六十五話",
+    "subtitle": "根強い信念に愛は芽吹く",
+    "volume": "第8巻",
+    "historical_context": "川路と澤の出会い・恋模様"
+  },
+  {
+    "ep_num": 66,
+    "episode_label": "第六十六話",
+    "subtitle": "ラブ台風１号・逢い引き",
+    "volume": "第8巻",
+    "historical_context": "川路と澤の逢い引きコメディ"
+  },
+  {
+    "ep_num": 67,
+    "episode_label": "第六十七話",
+    "subtitle": "ラブ台風２号・色男",
+    "volume": "第8巻",
+    "historical_context": "恋と幕末の嵐"
+  },
+  {
+    "ep_num": 68,
+    "episode_label": "第六十八話",
+    "subtitle": "暗殺の極意",
+    "volume": "第8巻",
+    "historical_context": "田中新兵衛・岡田以蔵・半次郎ら京の暗殺政局"
+  },
+  {
+    "ep_num": 69,
+    "episode_label": "第六十九話",
+    "subtitle": "天誅に夢中",
+    "volume": "第9巻",
+    "historical_context": "荒れ狂う京都の天誅ラッシュ"
+  },
+  {
+    "ep_num": 70,
+    "episode_label": "第七十話",
+    "subtitle": "地獄の使者の呪禁",
+    "volume": "第9巻",
+    "historical_context": "多賀者・タカとの最終決戦"
+  },
+  {
+    "ep_num": 71,
+    "episode_label": "第七十一話",
+    "subtitle": "怪物・タカの源流",
+    "volume": "第9巻",
+    "historical_context": "タカの過去と多賀者の終焉"
+  },
+  {
+    "ep_num": 72,
+    "episode_label": "第七十二話",
+    "subtitle": "新進奇鋭の男",
+    "volume": "第9巻",
+    "historical_context": "長州特別編「奇傑の狂想曲」開幕・高杉晋作"
+  },
+  {
+    "ep_num": 73,
+    "episode_label": "第七十三話",
+    "subtitle": "英国公使館焼き討ち",
+    "volume": "第9巻",
+    "historical_context": "高杉・久坂・伊藤らによる英国公使館焼き討ち"
+  },
+  {
+    "ep_num": 74,
+    "episode_label": "第七十四話",
+    "subtitle": "奇張って行こう",
+    "volume": "第9巻",
+    "historical_context": "長州藩の攘夷暴走"
+  },
+  {
+    "ep_num": 75,
+    "episode_label": "第七十五話",
+    "subtitle": "盈盈一水",
+    "volume": "第9巻",
+    "historical_context": "下関海峡での外国船砲撃と報復"
+  },
+  {
+    "ep_num": 76,
+    "episode_label": "第七十六話",
+    "subtitle": "奇張れ長州",
+    "volume": "第9巻",
+    "historical_context": "高杉晋作による「奇兵隊」創設"
+  },
+  {
+    "ep_num": 77,
+    "episode_label": "第七十七話",
+    "subtitle": "一念発奇",
+    "volume": "第9巻",
+    "historical_context": "奇兵隊の躍動と長州の熱狂"
+  },
+  {
+    "ep_num": 78,
+    "episode_label": "第七十八話",
+    "subtitle": "さめやらん酔いと思慕",
+    "volume": "第9巻",
+    "historical_context": "高杉と久坂の交錯する運命"
+  },
+  {
+    "ep_num": 79,
+    "episode_label": "第七十九話",
+    "subtitle": "海より出る鋼鉄の艦隊",
+    "volume": "第10巻",
+    "historical_context": "文久3年7月・イギリス艦隊7隻の錦江湾来航"
+  },
+  {
+    "ep_num": 80,
+    "episode_label": "第八十話",
+    "subtitle": "未来を見つめて",
+    "volume": "第10巻",
+    "historical_context": "開戦前夜の川路と妻・澤"
+  },
+  {
+    "ep_num": 81,
+    "episode_label": "第八十一話",
+    "subtitle": "スイカ売り決死隊",
+    "volume": "第10巻",
+    "historical_context": "奈良原・東郷平八郎らのスイカ売り決死隊"
+  },
+  {
+    "ep_num": 82,
+    "episode_label": "第八十二話",
+    "subtitle": "開戦",
+    "volume": "第10巻",
+    "historical_context": "薩英戦争開戦・暴風雨の砲撃戦"
+  },
+  {
+    "ep_num": 83,
+    "episode_label": "第八十三話",
+    "subtitle": "火花散る戦場の花",
+    "volume": "第10巻",
+    "historical_context": "各台場の死闘と川路の伝令奔走"
+  },
+  {
+    "ep_num": 84,
+    "episode_label": "第八十四話",
+    "subtitle": "薩摩の女をなむんな",
+    "volume": "第10巻",
+    "historical_context": "澤・ヒサら薩摩の女性たちの戦い"
+  },
+  {
+    "ep_num": 85,
+    "episode_label": "第八十五話",
+    "subtitle": "生を紡ぐ",
+    "volume": "第10巻",
+    "historical_context": "イギリス艦隊の撤退と薩英戦争の終結"
+  },
+  {
+    "ep_num": 86,
+    "episode_label": "第八十六話",
+    "subtitle": "似て非なる者",
+    "volume": "第10巻",
+    "historical_context": "戦後の薩摩と英国の接近・京都への視線"
+  },
+  {
+    "ep_num": 87,
+    "episode_label": "第八十七話",
+    "subtitle": "忠犬太郎",
+    "volume": "第11巻",
+    "historical_context": "京都政局への復帰と不穏な事件"
+  },
+  {
+    "ep_num": 88,
+    "episode_label": "第八十八話",
+    "subtitle": "剣を振るう理由",
+    "volume": "第11巻",
+    "historical_context": "朔平門外の変（姉小路公知暗殺事件）発生"
+  },
+  {
+    "ep_num": 89,
+    "episode_label": "第八十九話",
+    "subtitle": "行方知れずの忘れ形見",
+    "volume": "第11巻",
+    "historical_context": "現場に残された田中新兵衛の愛刀"
+  },
+  {
+    "ep_num": 90,
+    "episode_label": "第九十話",
+    "subtitle": "武士・田中新兵衛",
+    "volume": "第11巻",
+    "historical_context": "田中新兵衛の捕縛と奉行所での壮絶な自刃"
+  },
+  {
+    "ep_num": 91,
+    "episode_label": "第九十一話",
+    "subtitle": "噂は噂",
+    "volume": "第11巻",
+    "historical_context": "薩摩藩への嫌疑と孝明天皇・中川宮の動き"
+  },
+  {
+    "ep_num": 92,
+    "episode_label": "第九十二話",
+    "subtitle": "真夏のクーデター",
+    "volume": "第11巻",
+    "historical_context": "文久3年8月18日「八月十八日の政変」決行"
+  },
+  {
+    "ep_num": 93,
+    "episode_label": "第九十三話",
+    "subtitle": "街録！ええ格好してはりますなぁ",
+    "volume": "第11巻",
+    "historical_context": "長州追放後の京都と町人の反応"
+  },
+  {
+    "ep_num": 94,
+    "episode_label": "第九十四話",
+    "subtitle": "シン・選りすぐり組",
+    "volume": "第11巻",
+    "historical_context": "壬生浪士組が「新選組」の名を賜る"
+  },
+  {
+    "ep_num": 95,
+    "episode_label": "第九十五話",
+    "subtitle": "いるだけで嫌になる男",
+    "volume": "第11巻",
+    "historical_context": "一橋慶喜（二心様）の本格参戦"
+  },
+  {
+    "ep_num": 96,
+    "episode_label": "第九十六話",
+    "subtitle": "手に汗握り飯",
+    "volume": "第12巻",
+    "historical_context": "政変後の京都での諜報と日常"
+  },
+  {
+    "ep_num": 97,
+    "episode_label": "第九十七話",
+    "subtitle": "一隻沈めて一石投じる",
+    "volume": "第12巻",
+    "historical_context": "蒸気船長崎丸撃沈事件（長州による薩摩船砲撃）"
+  },
+  {
+    "ep_num": 98,
+    "episode_label": "第九十八話",
+    "subtitle": "狙われた殿の首",
+    "volume": "第12巻",
+    "historical_context": "高杉晋作・中岡慎太郎らによる島津久光暗殺計画"
+  },
+  {
+    "ep_num": 99,
+    "episode_label": "第九十九話",
+    "subtitle": "ゆる参与会議",
+    "volume": "第12巻",
+    "historical_context": "参与会議・一橋慶喜vs小松帯刀の心理戦"
+  },
+  {
+    "ep_num": 100,
+    "episode_label": "第百話",
+    "subtitle": "君の声を聞きたくて",
+    "volume": "第12巻",
+    "historical_context": "孝明天皇の苦悩と参与会議の瓦解"
+  },
+  {
+    "ep_num": 101,
+    "episode_label": "第百一話",
+    "subtitle": "松下を支える四柱",
+    "volume": "第12巻",
+    "historical_context": "追いつめられる長州藩と京都潜伏志士"
+  },
+  {
+    "ep_num": 102,
+    "episode_label": "第百二話",
+    "subtitle": "池田屋事件",
+    "volume": "第12巻",
+    "historical_context": "元治元年6月5日・新選組による「池田屋事件」"
+  },
+  {
+    "ep_num": 103,
+    "episode_label": "第百三話",
+    "subtitle": "たかが一粒、されど一粒",
+    "volume": "第12巻",
+    "historical_context": "池田屋事件の衝撃と川路の家族（澤の出産）"
+  },
+  {
+    "ep_num": 104,
+    "episode_label": "第百四話",
+    "subtitle": "煮えくり返る腹の内",
+    "volume": "第12巻",
+    "historical_context": "長州藩の激昂と率兵上京・禁門の変前夜"
+  },
+  {
+    "ep_num": 105,
+    "episode_label": "第百五話",
+    "subtitle": "【禁門の変第１ラウンド】桂を追う新選組",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "禁門の変開幕・桂小五郎と新選組の追跡劇"
+  },
+  {
+    "ep_num": 106,
+    "episode_label": "第百六話",
+    "subtitle": "【禁門の変第１ラウンド】河原に立つ",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "京都集結と開戦の火蓋"
+  },
+  {
+    "ep_num": 107,
+    "episode_label": "第百七話",
+    "subtitle": "【禁門の変第１ラウンド】太郎に潜入ミッセョン",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "川路の戦場潜入ミッション"
+  },
+  {
+    "ep_num": 108,
+    "episode_label": "第百八話",
+    "subtitle": "【禁門の変第１ラウンド】長州の往生際",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "長州軍の進撃"
+  },
+  {
+    "ep_num": 109,
+    "episode_label": "第百九話",
+    "subtitle": "【禁門の変第１ラウンド】慶喜の肝",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "禁裏御守衛総督・一橋慶喜の采配"
+  },
+  {
+    "ep_num": 110,
+    "episode_label": "第百十話",
+    "subtitle": "【禁門の変第１ラウンド】頭脳戦の軍配",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "序盤の戦術的攻防"
+  },
+  {
+    "ep_num": 111,
+    "episode_label": "第百十一話",
+    "subtitle": "【禁門の変第２ラウンド】長州の鬼",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "来島又兵衛ら長州勢の猛攻"
+  },
+  {
+    "ep_num": 112,
+    "episode_label": "第百十二話",
+    "subtitle": "【禁門の変第２ラウンド】英傑ひしめく蛤御門",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "蛤御門での激突・会津藩と長州藩"
+  },
+  {
+    "ep_num": 113,
+    "episode_label": "第百十三話",
+    "subtitle": "【禁門の変第２ラウンド】薩摩の戦法",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "西郷・川路・半次郎ら薩摩軍の参戦"
+  },
+  {
+    "ep_num": 114,
+    "episode_label": "第百十四話",
+    "subtitle": "【禁門の変第２ラウンド】落葉",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "戦場に散る命"
+  },
+  {
+    "ep_num": 115,
+    "episode_label": "第百十五話",
+    "subtitle": "【禁門の変第２ラウンド】白刃を交える",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "中村半次郎らの白兵戦"
+  },
+  {
+    "ep_num": 116,
+    "episode_label": "第百十六話",
+    "subtitle": "【禁門の変第２ラウンド】忠義と信頼",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "川路の狙撃（？／来島又兵衛戦）と西郷との連携"
+  },
+  {
+    "ep_num": 117,
+    "episode_label": "第百十七話",
+    "subtitle": "【禁門の変第３ラウンド】血路をひらけ",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "崩れる長州軍と撤退戦"
+  },
+  {
+    "ep_num": 118,
+    "episode_label": "第百十八話",
+    "subtitle": "【禁門の変第３ラウンド】命を懸けて死地を駆ける",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "久坂玄瑞・真木和泉らの死闘"
+  },
+  {
+    "ep_num": 119,
+    "episode_label": "第百十九話",
+    "subtitle": "【禁門の変第３ラウンド】覚悟と遺志",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "鷹司邸での久坂玄瑞らの覚悟"
+  },
+  {
+    "ep_num": 120,
+    "episode_label": "第百二十話",
+    "subtitle": "【禁門の変第３ラウンド】情念の炎",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "どんど焼け（京の大火）と久坂の最期"
+  },
+  {
+    "ep_num": 121,
+    "episode_label": "第百二十一話",
+    "subtitle": "【禁門の変最終ラウンド】「将」の器",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "西郷吉之助の将器と戦場の収束"
+  },
+  {
+    "ep_num": 122,
+    "episode_label": "第百二十二話",
+    "subtitle": "【禁門の変最終ラウンド】決死の賭け",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "残党掃討と天王山の戦い"
+  },
+  {
+    "ep_num": 123,
+    "episode_label": "第百二十三話",
+    "subtitle": "【禁門の変最終ラウンド】小さな身体に大きな覚悟",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "戦火の中の川路の奮闘"
+  },
+  {
+    "ep_num": 124,
+    "episode_label": "第百二十四話",
+    "subtitle": "【禁門の変最終ラウンド】執念の帰郷",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "敗走する長州勢の帰郷"
+  },
+  {
+    "ep_num": 125,
+    "episode_label": "第百二十五話",
+    "subtitle": "【禁門の変最終ラウンド】後始末",
+    "volume": "未収録（13巻予定）",
+    "historical_context": "禁門の変の事後処理（2026年10月15日最新配信話）"
+  }
+]
