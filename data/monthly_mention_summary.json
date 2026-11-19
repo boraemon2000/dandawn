@@ -562,15 +562,29 @@
   {
     "year_month": "2026-10",
     "month_label": "2026年10月",
+    "weeks_count": 5,
+    "published_weeks": 4,
+    "hiatus_weeks": 1,
+    "monthly_total_mentions": 106246,
+    "monthly_x_mentions": 97762,
+    "monthly_review_mentions": 1816,
+    "avg_weekly_mentions": 21249,
+    "peak_weekly_mentions": "36,800件（2026-10-29：🔥 モーニング48号表紙！第126話「終幕」（禁門の変編堂々完結））",
+    "cumulative_monthly_mentions": 1368016,
+    "major_topics": "本誌第125話「【禁門の変最終ラウンド】後始末」、📕 第13巻（12月22日発売確定）告知＆充電休載、🔥 モーニング48号表紙！第126話「終幕」（禁門の変編堂々完結）"
+  },
+  {
+    "year_month": "2026-11",
+    "month_label": "2026年11月",
     "weeks_count": 3,
     "published_weeks": 3,
     "hiatus_weeks": 0,
-    "monthly_total_mentions": 45454,
-    "monthly_x_mentions": 41578,
-    "monthly_review_mentions": 690,
-    "avg_weekly_mentions": 15151,
-    "peak_weekly_mentions": "29,400件（2026-10-15：🔥 本誌最新話・第125話「【禁門の変最終ラウンド】後始末」）",
-    "cumulative_monthly_mentions": 1307224,
-    "major_topics": "🔥 本誌最新話・第125話「【禁門の変最終ラウンド】後始末」"
+    "monthly_total_mentions": 55299,
+    "monthly_x_mentions": 50897,
+    "monthly_review_mentions": 825,
+    "avg_weekly_mentions": 18433,
+    "peak_weekly_mentions": "39,200件（2026-11-12：🔥 第128話「坂本龍馬という男」配信（Xトレンド入り））",
+    "cumulative_monthly_mentions": 1423315,
+    "major_topics": "🔥 第128話「坂本龍馬という男」配信（Xトレンド入り）、🔥 最新話・第129話「大海の胎動」掲載"
   }
 ]
