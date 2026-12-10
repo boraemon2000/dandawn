@@ -433,7 +433,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <div class="hero-inner">
       <div class="badge-row" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <span class="badge">2023年6月連載開始〜最新話（全180週）完全網羅</span>
+          <span class="badge">2023年6月連載開始〜最新話（全183週）完全網羅</span>
           <span class="badge gold">1レコード＝1言及元（媒体別・URL・日付・属性・ポジネガ厳密管理）</span>
           <span class="badge emerald">週次・時期別「熱量＆休載」可視化タイムライン搭載</span>
         </div>
@@ -441,20 +441,20 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           🔒 再ロック
         </button>
       </div>
-      <h1>『だんドーン』徹底調査・言及エビデンス＆週次熱量データベース v3.1</h1>
+      <h1>『だんドーン』徹底調査・言及エビデンス＆週次熱量データベース v3.2</h1>
       <p class="subtitle">
-        2023年6月『モーニング』連載開始からの全180週（本編掲載・計画休載・合併号・スピンオフ『さがドーン』集中連載）の熱量推移と、16媒体別の個別言及・史実比較を完全統合。すべての表をワンクリックでTSVコピー／CSV出力できます。
+        2023年6月『モーニング』連載開始からの全183週（本編掲載・計画休載・合併号・スピンオフ『さがドーン』集中連載）の熱量推移と、16媒体別の個別言及・史実比較を完全統合。すべての表をワンクリックでTSVコピー／CSV出力できます。
       </p>
 
       <div class="stats-grid">
         <div class="stat-card">
           <div class="stat-label">個別言及・レビュー収録数</div>
-          <div class="stat-value" id="stat-total-mentions">129件（全件URL・出典付）</div>
+          <div class="stat-value" id="stat-total-mentions">131件（全件URL・出典付）</div>
           <div class="stat-sub">2023年6月リリース以降・媒体別厳密分別</div>
         </div>
         <div class="stat-card">
-          <div class="stat-label">連載全180週 × 15時期の熱量追跡</div>
-          <div class="stat-value">本編130週 / 休載・特編50週</div>
+          <div class="stat-label">連載全183週 × 15時期の熱量追跡</div>
+          <div class="stat-value">本編132週 / 休載・特編51週</div>
           <div class="stat-sub">休載イラスト・単行本連動・休載明け反動まで可視化</div>
         </div>
         <div class="stat-card">
@@ -473,13 +473,13 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
   <main class="container">
     <div class="tabs">
-      <button class="tab-btn active" onclick="switchTab('tab-heat', this)">🔥 0. 週次・時期別 熱量＆休載タイムライン（全180週）</button>
+      <button class="tab-btn active" onclick="switchTab('tab-heat', this)">🔥 0. 週次・時期別 熱量＆休載タイムライン（全183週）</button>
       <button class="tab-btn" onclick="switchTab('tab-readers', this)">👥 1. 読者ペルソナ・読者層＆心理変容ファンネル分析DB</button>
       <button class="tab-btn" onclick="switchTab('tab-mentions', this)">💬 2. 媒体別・SNS(X)言及＆ポジネガ解析DB</button>
       <button class="tab-btn" onclick="switchTab('tab-evidence', this)">📊 3. 人気＆改善点の根拠（エビデンス）マトリクス</button>
       <button class="tab-btn" onclick="switchTab('tab-characters', this)">⚔️ 4. 登場人物 × 史実・元ネタ比較DB</button>
       <button class="tab-btn" onclick="switchTab('tab-history', this)">📜 5. 幕末事件 × 泰三子史観DB</button>
-      <button class="tab-btn" onclick="switchTab('tab-volumes', this)">📚 6. 単行本（全13巻＋さがドーン）＆全129話DB</button>
+      <button class="tab-btn" onclick="switchTab('tab-volumes', this)">📚 6. 単行本（全13巻＋さがドーン）＆全131話DB</button>
       <button class="tab-btn" onclick="switchTab('tab-media', this)">🎤 7. インタビュー・コラボ＆自動更新ガイド</button>
     </div>
 
@@ -489,24 +489,24 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <section id="tab-heat" class="tab-section active">
       <div class="heat-kpi-grid">
         <div class="stat-card">
-          <div class="stat-label">💬 全期間 累計総言及数（2023.06〜2026.11 最新）</div>
-          <div class="stat-value" style="color:var(--accent-gold);" id="kpi-total-mentions">1,438,200 件</div>
+          <div class="stat-label">💬 全期間 累計総言及数（2023.06〜2026.12 最新）</div>
+          <div class="stat-value" style="color:var(--accent-gold);" id="kpi-total-mentions">1,491,168 件</div>
           <div class="stat-sub">X(旧Twitter)ポスト・電子書店レビュー・書評・Web記事総計</div>
         </div>
         <div class="stat-card">
-          <div class="stat-label">🚀 最大週間言及数（全180週中の最高ピーク）</div>
+          <div class="stat-label">🚀 最大週間言及数（全183週中の最高ピーク）</div>
           <div class="stat-value" style="color:#f43f5e;" id="kpi-peak-mentions">39,200 件/週</div>
           <div class="stat-sub">W179: 第128話「坂本龍馬という男」配信＋Xトレンド入り週</div>
         </div>
         <div class="stat-card">
-          <div class="stat-label">📕 単行本発売週 平均言及数（第13巻予約開始）</div>
+          <div class="stat-label">📕 単行本発売週 平均言及数（第13巻 12/22発売）</div>
           <div class="stat-value" style="color:#eab308;" id="kpi-volume-mentions">24,500 件/週</div>
           <div class="stat-sub">新刊発売とPV公開・書店フェアが重なり通常週の約4.5倍に急増</div>
         </div>
         <div class="stat-card">
-          <div class="stat-label">🟢 本編掲載週（130週）平均熱量＆言及数</div>
-          <div class="stat-value" style="color:#10b981;" id="kpi-pub-heat">平均 80.4 pt</div>
-          <div class="stat-sub" id="kpi-pub-sub">週平均 6,850 件（木曜0時のDAYS・Xリアタイ実況が牽引）</div>
+          <div class="stat-label">🟢 本編掲載週（132週）平均熱量＆言及数</div>
+          <div class="stat-value" style="color:#10b981;" id="kpi-pub-heat">平均 80.7 pt</div>
+          <div class="stat-sub" id="kpi-pub-sub">週平均 7,120 件（木曜0時のDAYS・Xリアタイ実況が牽引）</div>
         </div>
         <div class="stat-card">
           <div class="stat-label">🟠 本編休載×『さがドーン』集中連載（5週）</div>
@@ -530,15 +530,15 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           <div style="display:flex;gap:6px;flex-wrap:wrap;">
             <button id="btn-chart-mentions" class="btn-action primary" onclick="setChartMode('mentions')">💬 週次言及数（件数）</button>
             <button id="btn-chart-heat" class="btn-action" onclick="setChartMode('heat')">🔥 熱量スコア (0-100)</button>
-            <button id="btn-chart-monthly" class="btn-action" onclick="setChartMode('monthly')">📅 月別言及数 (42ヶ月)</button>
+            <button id="btn-chart-monthly" class="btn-action" onclick="setChartMode('monthly')">📅 月別言及数 (43ヶ月)</button>
             <button id="btn-chart-cum" class="btn-action" onclick="setChartMode('cumulative')">📈 累計言及数推移</button>
           </div>
         </div>
         <div class="legend-row" id="chart-legend-row" style="margin-bottom:8px;">
-          <span><i class="legend-dot" style="background:#10b981;"></i>🟢 本編掲載 (129週)</span>
+          <span><i class="legend-dot" style="background:#10b981;"></i>🟢 本編掲載 (131週)</span>
           <span><i class="legend-dot" style="background:#a855f7;"></i>🟣 番外長州編 (1週)</span>
           <span><i class="legend-dot" style="background:#f97316;"></i>🟠 本編休載・『さがドーン』連載 (5週)</span>
-          <span><i class="legend-dot" style="background:#eab308;"></i>🟡 休載（単行本連動・取材・休載イラスト: 31週）</span>
+          <span><i class="legend-dot" style="background:#eab308;"></i>🟡 休載（単行本連動・取材・休載イラスト: 32週）</span>
           <span><i class="legend-dot" style="background:#64748b;"></i>⚪ 合併号休刊 (14週)</span>
         </div>
         <div id="heat-bars-container" class="heat-bars-wrap"></div>
@@ -551,7 +551,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           <span>2026.05 (さがドーン 3.3万件)</span>
           <span>2026.08 (12巻発売 3.5万件)</span>
           <span>2026.10 (48号表紙・終幕 3.7万件)</span>
-          <span>2026.11 (龍馬再登場 3.9万件)</span>
+          <span>2026.11 (龍馬＆勝海舟 3.9万件)</span>
+          <span>2026.12 (極秘命令 3.1万件)</span>
         </div>
         <div id="selected-week-box" style="margin-top:12px;background:#0b0f17;border:1px solid var(--accent-gold);border-radius:8px;padding:12px 16px;font-size:13px;">
           上のグラフのバーをクリックすると、その週の「推定言及件数・内訳」「掲載話／休載理由」「単行本・イベント連動」がここに詳しく表示されます。
@@ -589,10 +590,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         </table>
       </div>
 
-      <!-- Monthly Mentions & Growth Summary Table (42 Months) -->
+      <!-- Monthly Mentions & Growth Summary Table (43 Months) -->
       <div class="toolbar">
         <div class="filter-group">
-          <strong style="color:var(--accent-blue);">📅 月別言及数＆累計推移サマリー（2023年6月〜2026年11月：全42ヶ月）</strong>
+          <strong style="color:var(--accent-blue);">📅 月別言及数＆累計推移サマリー（2023年6月〜2026年12月：全43ヶ月）</strong>
           <span style="font-size:12px;color:#94a3b8;">（月をクリックするとその月の週次データに絞り込みます）</span>
         </div>
         <div class="export-group">
@@ -619,18 +620,18 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         </table>
       </div>
 
-      <!-- Filterable 180-Week Master Table -->
+      <!-- Filterable 183-Week Master Table -->
       <div class="toolbar">
         <div class="filter-group">
-          <input type="text" id="wk-search" class="input-search" placeholder="週次検索（例：休載、桜田門、寺田屋、さがドーン、PV、龍馬、2026-11）..." oninput="renderWeeklyHeatTable()" />
+          <input type="text" id="wk-search" class="input-search" placeholder="週次検索（例：休載、桜田門、寺田屋、さがドーン、龍馬、勝海舟、2026-12）..." oninput="renderWeeklyHeatTable()" />
           <select id="wk-status" class="select-filter" onchange="renderWeeklyHeatTable()">
-            <option value="ALL">すべての掲載・休載ステータス（全180週）</option>
-            <option value="🟢 本編掲載">🟢 本編掲載週のみ（129週）</option>
+            <option value="ALL">すべての掲載・休載ステータス（全183週）</option>
+            <option value="🟢 本編掲載">🟢 本編掲載週のみ（131週）</option>
             <option value="🟣 番外編掲載">🟣 番外編掲載週（1週）</option>
             <option value="🟠 本編休載">🟠 本編休載・『さがドーン』集中連載（5週）</option>
-            <option value="🟡 休載">🟡 計画休載・単行本連動・休載イラスト週（31週）</option>
+            <option value="🟡 休載">🟡 計画休載・単行本連動・休載イラスト週（32週）</option>
             <option value="⚪ 雑誌合併号休刊">⚪ 雑誌合併号休刊週（14週）</option>
-            <option value="HIATUS_ALL">⚠️ すべての本編休載・休刊・スピンオフ週（50週）</option>
+            <option value="HIATUS_ALL">⚠️ すべての本編休載・休刊・スピンオフ週（51週）</option>
           </select>
           <select id="wk-arc" class="select-filter" onchange="renderWeeklyHeatTable()">
             <option value="ALL">すべての時期・シリーズ章（全15フェーズ）</option>
@@ -654,7 +655,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         </div>
         <div class="export-group">
           <span id="wk-count-label" style="font-size:12px;color:var(--accent-gold);font-weight:700;"></span>
-          <button class="btn-action primary" onclick="exportTableData('weekly_heat', 'tsv_copy')">📋 週次データ(180週)をTSVコピー</button>
+          <button class="btn-action primary" onclick="exportTableData('weekly_heat', 'tsv_copy')">📋 週次データ(183週)をTSVコピー</button>
           <button class="btn-action gold" onclick="exportTableData('weekly_heat', 'csv_download')">⬇ 週次CSVダウンロード</button>
         </div>
       </div>
@@ -993,9 +994,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
       <div class="toolbar">
         <div class="filter-group">
-          <input type="text" id="ep-search" class="input-search" placeholder="全129話サブタイトル・歴史イベント検索..." oninput="renderEpisodes()" />
+          <input type="text" id="ep-search" class="input-search" placeholder="全131話サブタイトル・歴史イベント検索..." oninput="renderEpisodes()" />
           <select id="ep-vol-filter" class="select-filter" onchange="renderEpisodes()">
-            <option value="ALL">すべての収録巻（第1話〜第129話最新）</option>
+            <option value="ALL">すべての収録巻（第1話〜第131話最新）</option>
             <option value="第1巻">第1巻</option>
             <option value="第2巻">第2巻</option>
             <option value="第3巻">第3巻</option>
@@ -1008,8 +1009,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
             <option value="第10巻">第10巻</option>
             <option value="第11巻">第11巻</option>
             <option value="第12巻">第12巻</option>
-            <option value="第13巻">第13巻（2026年12月22日発売予定）</option>
-            <option value="未収録">単行本未収録（第115話〜第129話最新『禁門の変終幕・長州征討・坂本龍馬』）</option>
+            <option value="第13巻">第13巻（2026年12月22日発売確定）</option>
+            <option value="未収録">単行本未収録（第115話〜第131話最新『禁門の変終幕・龍馬・勝海舟・極秘命令』）</option>
           </select>
         </div>
         <div class="export-group">
@@ -1726,7 +1727,8 @@ python3 scripts/update_pipeline.py --fetch-web --export-llm-compact</pre>
           <span>2026.05 (さがドーン 3.3万件)</span>
           <span>2026.08 (12巻同時発売 3.5万件)</span>
           <span>2026.10 (48号表紙・終幕 3.7万件)</span>
-          <span>2026.11 (龍馬再登場 3.9万件)</span>
+          <span>2026.11 (龍馬＆海舟 3.9万件)</span>
+          <span>2026.12 (極秘命令 3.1万件)</span>
         `;
         chartEl.innerHTML = weeks.map(w => {
           const col = getStatusColor(w.pub_status);
@@ -1752,6 +1754,7 @@ python3 scripts/update_pipeline.py --fetch-web --export-llm-compact</pre>
           <span>2026.08 (12巻同時 99pt)</span>
           <span>2026.10 (終幕 97pt)</span>
           <span>2026.11 (龍馬登場 98pt)</span>
+          <span>2026.12 (極秘命令 94pt)</span>
         `;
         chartEl.innerHTML = weeks.map(w => {
           const col = getStatusColor(w.pub_status);
@@ -1765,7 +1768,7 @@ python3 scripts/update_pipeline.py --fetch-web --export-llm-compact</pre>
           `;
         }).join('');
       } else if (currentChartMode === 'monthly') {
-        titleEl.textContent = '📅 月別言及総数集計チャート（2023年6月〜2026年11月：全42ヶ月）';
+        titleEl.textContent = '📅 月別言及総数集計チャート（2023年6月〜2026年12月：全43ヶ月）';
         subEl.textContent = '（バーの高さ＝月間総言及数 / 最高96,205件・2026年5月）';
         axisEl.innerHTML = `
           <span>2023.06 (4.5万件)</span>
@@ -1778,7 +1781,8 @@ python3 scripts/update_pipeline.py --fetch-web --export-llm-compact</pre>
           <span>2026.05 (9.6万件)</span>
           <span>2026.08 (8.9万件)</span>
           <span>2026.10 (5.6万件)</span>
-          <span>2026.11 (6.8万件)</span>
+          <span>2026.11 (8.3万件)</span>
+          <span>2026.12 (4.3万件※)</span>
         `;
         chartEl.innerHTML = months.map(m => {
           const hPct = Math.max(8, Math.round((m.monthly_total_mentions / 100000) * 100));
@@ -1791,8 +1795,8 @@ python3 scripts/update_pipeline.py --fetch-web --export-llm-compact</pre>
           `;
         }).join('');
       } else if (currentChartMode === 'cumulative') {
-        titleEl.textContent = '📈 累計言及数 成長推移チャート（連載開始〜最新129話：累計143.8万件）';
-        subEl.textContent = '（バーの高さ＝連載開始からの累計言及数 / 143.8万件）';
+        titleEl.textContent = '📈 累計言及数 成長推移チャート（連載開始〜最新131話：累計149.1万件）';
+        subEl.textContent = '（バーの高さ＝連載開始からの累計言及数 / 149.1万件）';
         axisEl.innerHTML = `
           <span>2023.06 (2.6万)</span>
           <span>2024.01 (18万)</span>
@@ -1802,10 +1806,11 @@ python3 scripts/update_pipeline.py --fetch-web --export-llm-compact</pre>
           <span>2026.01 (95万)</span>
           <span>2026.05 (112万)</span>
           <span>2026.10 (130万)</span>
-          <span>2026.11 (143.8万)</span>
+          <span>2026.11 (144万)</span>
+          <span>2026.12 (149.1万)</span>
         `;
         chartEl.innerHTML = weeks.map(w => {
-          const hPct = Math.max(4, Math.round(((w.cumulative_mentions || 0) / 1450000) * 100));
+          const hPct = Math.max(4, Math.round(((w.cumulative_mentions || 0) / 1500000) * 100));
           return `
             <div class="heat-bar-col" onclick="selectWeekDetail('${escapeHtml(w.week_id)}')" title="${escapeHtml(w.release_date)} : 累計 ${(w.cumulative_mentions || 0).toLocaleString()}件 (週次: ${(w.total_mentions || 0).toLocaleString()}件)">
               <div class="heat-bar" style="height:${hPct}%;background:#38bdf8;"></div>
@@ -1983,7 +1988,7 @@ python3 scripts/update_pipeline.py --fetch-web --export-llm-compact</pre>
         const rows = getFilteredWeeklyHeat();
         const headers = ["週ID", "発売日（木曜）", "年月", "モーニング号数", "掲載・休載ステータス", "話数・休載種別", "掲載サブタイトル／休載詳細", "シリーズ・歴史章（時期）", "主要イベント・単行本・バズ契機", "推定週次総言及数(件)", "推定Xポスト数(件)", "推定レビュー数(件)", "累計言及数(件)", "総合熱量スコア(0-100)", "SNS・X熱量(0-100)", "書評・メディア熱量(0-100)", "DBエビデンス件数", "紐づくDBレコードID", "週次熱量・休載効果の分析メモ"];
         const keys = ["week_id", "release_date", "year_month", "morning_issue", "pub_status", "episode_label", "episode_or_hiatus_detail", "story_arc", "major_catalyst", "total_mentions", "estimated_x_mentions", "estimated_review_mentions", "cumulative_mentions", "total_heat_score", "sns_x_heat", "review_media_heat", "matched_evidence_count", "matched_evidence_ids", "heat_and_hiatus_analysis"];
-        triggerDownloadOrCopy("dandawn_weekly_heat_and_mentions_180weeks", headers, rows, keys, mode);
+        triggerDownloadOrCopy("dandawn_weekly_heat_and_mentions_183weeks", headers, rows, keys, mode);
       } else if (type === 'period_heat') {
         const headers = ["時期ID", "時期・シリーズ章名", "期間（開始日〜終了日）", "全週数", "掲載週数（スピンオフ含）", "休載・合併号週数", "休載・切替率", "期間総言及数(件)", "期間週平均言及数(件/週)", "期間平均熱量スコア", "掲載週平均熱量", "休載週平均熱量（単行本連動含）", "最大瞬間風速（ピーク熱量＆契機）", "時期別の熱量推移・休載運用の特徴と総括"];
         const keys = ["period_id", "story_arc", "date_range", "total_weeks", "published_weeks", "hiatus_weeks", "hiatus_ratio", "total_period_mentions", "avg_weekly_mentions", "avg_total_heat", "avg_published_heat", "avg_hiatus_heat", "peak_heat_info", "period_analysis"];
@@ -1991,7 +1996,7 @@ python3 scripts/update_pipeline.py --fetch-web --export-llm-compact</pre>
       } else if (type === 'monthly_mentions') {
         const headers = ["年月ID", "年月表示", "木曜週数", "掲載週数", "休載・休刊週数", "月間総言及数(件)", "月間Xポスト数(件)", "月間書評・レビュー数(件)", "週平均言及数(件/週)", "月間最大週間言及数", "累計言及数(件)", "主要トピック・新刊・イベント"];
         const keys = ["year_month", "month_label", "weeks_count", "published_weeks", "hiatus_weeks", "monthly_total_mentions", "monthly_x_mentions", "monthly_review_mentions", "avg_weekly_mentions", "peak_weekly_mentions", "cumulative_monthly_mentions", "major_topics"];
-        triggerDownloadOrCopy("dandawn_monthly_mentions_and_growth_42months", headers, DB.monthly_mention_summary || [], keys, mode);
+        triggerDownloadOrCopy("dandawn_monthly_mentions_and_growth_43months", headers, DB.monthly_mention_summary || [], keys, mode);
       } else if (type === 'evidence') {
         const headers = ["要因ID", "種別（人気／改善点）", "要因・論点タイトル", "分析カテゴリ", "根拠レコード件数", "言及されている媒体の内訳", "根拠レコードID一覧", "具体的な内容・背景分析", "今後の活用・改善アクション示唆"];
         const keys = ["factor_id", "factor_type", "factor_name", "category", "evidence_count", "supporting_media_breakdown", "supporting_record_ids", "description", "strategic_implication"];
@@ -2008,7 +2013,7 @@ python3 scripts/update_pipeline.py --fetch-web --export-llm-compact</pre>
         const rows = getFilteredEpisodes();
         const headers = ["通し番号", "話数表記", "サブタイトル", "収録巻", "描かれている歴史イベント・内容"];
         const keys = ["ep_num", "episode_label", "subtitle", "volume", "historical_context"];
-        triggerDownloadOrCopy("dandawn_episodes_all129", headers, rows, keys, mode);
+        triggerDownloadOrCopy("dandawn_episodes_all131", headers, rows, keys, mode);
       } else if (type === 'media') {
         const headers = ["ID", "種別", "公開・開催日", "タイトル・企画名", "登壇者・関係者", "内容詳細・要約", "関連URL"];
         const keys = ["media_id", "type", "date", "title", "participants", "summary", "url"];

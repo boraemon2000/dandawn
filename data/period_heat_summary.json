@@ -226,17 +226,17 @@
   {
     "period_id": "P15",
     "story_arc": "ARC-14: 第14巻収録予定・第一次長州征討＆坂本龍馬編",
-    "date_range": "2026-11-05 〜 2026-11-19",
-    "total_weeks": 3,
-    "published_weeks": 3,
-    "hiatus_weeks": 0,
-    "hiatus_ratio": "0.0%",
-    "avg_total_heat": 88.3,
-    "avg_published_heat": 88.3,
-    "avg_hiatus_heat": 0.0,
-    "total_period_mentions": 55299,
-    "avg_weekly_mentions": 18433,
+    "date_range": "2026-11-05 〜 2026-12-10",
+    "total_weeks": 6,
+    "published_weeks": 5,
+    "hiatus_weeks": 1,
+    "hiatus_ratio": "16.7%",
+    "avg_total_heat": 87.7,
+    "avg_published_heat": 90.4,
+    "avg_hiatus_heat": 74.0,
+    "total_period_mentions": 123152,
+    "avg_weekly_mentions": 20525,
     "peak_heat_info": "98pt（2026-11-12：🔥 第128話「坂本龍馬という男」配信（Xトレンド入り））",
-    "period_analysis": "禁門の変直後の焦土と化した京で治安維持に奔走する川路の警察的視点と、第128話「坂本龍馬という男」での坂本龍馬本格再登場。第1話プロローグ（大政奉還）の伏線が回収され始める最新現在進行形アーク。"
+    "period_analysis": "禁門の変直後の焦土と化した京で治安維持に奔走する川路の警察的視点と、第128話「坂本龍馬という男」・第129話「勝海舟という男」での幕末両雄の登場、そして第130話「手と眼」・第131話「極秘命令」へと続く最新現在進行形アーク。"
   }
 ]

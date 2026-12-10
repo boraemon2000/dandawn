@@ -7,9 +7,9 @@
     "publisher": "講談社",
     "magazine": "モーニング（週刊） / コミックDAYS / マガポケ",
     "serialization_start": "2023-06-15（『モーニング』2023年29号）※当初2022年10月予定から作者夫の急逝により約8ヶ月延期",
-    "latest_status": "既刊12巻＋第13巻（2026-12-22発売予定）／ 本編第129話まで配信中（2026-11-20最新）",
+    "latest_status": "既刊12巻＋第13巻（2026-12-22発売確定・ISBN 978-4-06-545695-8）／ 本編第131話「極秘命令」まで配信中（2026-12-10最新）",
     "spinoff": "『さがドーン 〜江藤新平と肥前の妖怪〜』（全1巻・2026-08-21発売）",
-    "last_updated": "2026-11-20 08:40:33"
+    "last_updated": "2026-12-10 10:28:52"
   },
   "mentions_and_reviews": [
     {
@@ -2043,6 +2043,38 @@
       "content_quote_or_summary": "「禁門の変の地獄絵図から一転して坂本龍馬と勝海舟の風が吹き込んできた。薩摩と長州の間を取り持つ龍馬の動きが、第1話の『大政奉還』へと繋がっていくんだと思うとワクワクが止まらない。シリアスと笑いの配分が完璧すぎる」",
       "evidence_analysis": "コミックDAYS・マガポケの読者コメント欄における第128話への反響。大政奉還および西南戦争への物語の結実に対する期待値の高さを示すエビデンス。",
       "source_url": "https://comic-days.com/episode/12207421984055938552"
+    },
+    {
+      "id": "SNS-X-046",
+      "posted_date": "2026-11-26",
+      "media_category": "SNS (X / 旧Twitter)",
+      "site_name": "X (旧Twitter)",
+      "author_handle": "歴史・幕末漫画ファン有志",
+      "account_attribute": "②歴史ファン・研究者層",
+      "target_scope": "第129話「勝海舟という男」",
+      "rating_display": "Xトレンド入り・4,100いいね",
+      "sentiment": "ポジティブ（熱狂・絶賛）",
+      "popularity_factor_tag": "POP-03: 川路×西郷×大久保×半次郎のキャラ造形とバディ感",
+      "improvement_factor_tag": "なし",
+      "content_quote_or_summary": "「第128話『坂本龍馬という男』に続いて第129話『勝海舟という男』きた！泰三子先生の描く勝海舟、記号的な英雄じゃなくて表裏も毒も生々しく描かれてて最高に面白い。この怪人コンビに西郷さんと川路がどう絡んでいくのか目が離せない」",
+      "evidence_analysis": "第129話「勝海舟という男」配信に伴うX上の反響。英雄のステレオタイプを排した生々しい人物描写が高く評価されている根拠。",
+      "source_url": "https://x.com/search?q=だんドーン+勝海舟という男"
+    },
+    {
+      "id": "MEDIA-PUB-015",
+      "posted_date": "2026-12-05",
+      "media_category": "商業メディア・新聞",
+      "site_name": "講談社コミックプラス / 版元ドットコム",
+      "author_handle": "講談社 モーニングKC 編集部",
+      "account_attribute": "①公式・作者・関係者",
+      "target_scope": "単行本第13巻（ISBN: 978-4-06-545695-8）",
+      "rating_display": "書誌確定・12月22日発売",
+      "sentiment": "ポジティブ（熱狂・絶賛）",
+      "popularity_factor_tag": "POP-07: 休載時の熱量維持・戦略的告知と公式スピンオフの成功",
+      "improvement_factor_tag": "なし",
+      "content_quote_or_summary": "『だんドーン』第13巻（講談社モーニングKC／ISBN: 978-4-06-545695-8／定価792円）2026年12月22日発売確定！8月18日の政変後の京を舞台に、長州進軍〜「禁門の変」開幕・来島又兵衛との激闘を収録。丸善ジュンク堂・ヨドバシ・版元ドットコム等で予約受付中。",
+      "evidence_analysis": "第13巻の公式ISBN（978-4-06-545695-8）および定価・収録内容の確定を示す書誌エビデンス。",
+      "source_url": "https://www.hanmoto.com/bd/isbn/9784065456958"
     }
   ],
   "evidence_matrix": [
@@ -2073,9 +2105,9 @@
       "factor_type": "人気の根拠（ポジティブ要因）",
       "factor_name": "川路×西郷×大久保×半次郎のキャラ造形とバディ感",
       "category": "人気の根拠（キャラクター魅力）",
-      "evidence_count": 19,
-      "supporting_media_breakdown": "X (旧Twitter)(5件) / X (旧Twitter) / Yahoo!リアルタイム検索(1件) / 読書メーター(3件) / ブクログ (Booklog)(2件) / コミックシーモア(1件) / 楽天ブックス（楽天Kobo）(1件) / ブックライブ (BookLive!)(1件) / はてなブログ「akのもろもろの話」(2件) / ダ・ヴィンチWeb(1件) / X (旧Twitter) / リアルタイム自動取得(1件) / 日経ビジネス電子版(1件)",
-      "supporting_record_ids": "SNS-X-003, SNS-X-012, SNS-X-014, SNS-X-016, SNS-X-024, BM-002, BM-012, BM-013, BKL-001, BKL-003, CMOA-002, RKT-001, BLV-001, HTN-002, HTN-006, MED-002, SNS-LIVE-E01028, RSS-LIVE-EA65CC, SNS-X-045",
+      "evidence_count": 20,
+      "supporting_media_breakdown": "X (旧Twitter)(6件) / X (旧Twitter) / Yahoo!リアルタイム検索(1件) / 読書メーター(3件) / ブクログ (Booklog)(2件) / コミックシーモア(1件) / 楽天ブックス（楽天Kobo）(1件) / ブックライブ (BookLive!)(1件) / はてなブログ「akのもろもろの話」(2件) / ダ・ヴィンチWeb(1件) / X (旧Twitter) / リアルタイム自動取得(1件) / 日経ビジネス電子版(1件)",
+      "supporting_record_ids": "SNS-X-003, SNS-X-012, SNS-X-014, SNS-X-016, SNS-X-024, BM-002, BM-012, BM-013, BKL-001, BKL-003, CMOA-002, RKT-001, BLV-001, HTN-002, HTN-006, MED-002, SNS-LIVE-E01028, RSS-LIVE-EA65CC, SNS-X-045, SNS-X-046",
       "description": "『ハコヅメ』の源そっくりな腹黒実務家・川路、黒目がちで本心が読めない天然の怪物・西郷、目の光が消えていく胃痛の苦労人・大久保、人懐っこい狂犬・中村半次郎など、全キャラの造形とバディ関係。",
       "strategic_implication": "女性読者層やバディ・群像劇ファンには「川路×西郷」「川路×半次郎」「西郷×大久保の激重感情」の人間関係相関図を見せることが強力な導線になる。"
     },
@@ -2117,9 +2149,9 @@
       "factor_type": "人気の根拠（ポジティブ要因）",
       "factor_name": "島津久光・井伊直弼・徳川慶喜・薩摩の狂気の多面的再定義",
       "category": "人気の根拠（歴史解釈の新鮮さ）",
-      "evidence_count": 15,
-      "supporting_media_breakdown": "X (旧Twitter)(4件) / マガポケ（少年マガジン公式アプリ）コメント欄(1件) / 読書メーター(4件) / Amazon.co.jp カスタマーレビュー(1件) / note(3件) / はてなブログ「INVISIBLE Dojo.」(1件) / Amebaブログ「さくらの暇つぶし日記」(1件)",
-      "supporting_record_ids": "SNS-X-020, SNS-X-022, SNS-X-025, SNS-X-027, MGP-001, BM-009, BM-023, BM-025, BM-026, AMZ-006, NOTE-001, NOTE-003, NOTE-005, HTN-008, AMB-002",
+      "evidence_count": 16,
+      "supporting_media_breakdown": "X (旧Twitter)(4件) / マガポケ（少年マガジン公式アプリ）コメント欄(1件) / 読書メーター(4件) / Amazon.co.jp カスタマーレビュー(1件) / note(3件) / はてなブログ「INVISIBLE Dojo.」(1件) / Amebaブログ「さくらの暇つぶし日記」(1件) / 講談社コミックプラス / 版元ドットコム(1件)",
+      "supporting_record_ids": "SNS-X-020, SNS-X-022, SNS-X-025, SNS-X-027, MGP-001, BM-009, BM-023, BM-025, BM-026, AMZ-006, NOTE-001, NOTE-003, NOTE-005, HTN-008, AMB-002, MEDIA-PUB-015",
       "description": "従来の歴史作品で悪役や暗君とされがちだった井伊直弼や島津久光を「信念と苦悩を持つリーダー」として再評価し、逆に主人公側の薩摩藩の野蛮さ（「指定暴力団」っぷり）や新選組の暴力性もフェアに描く「敵は寺田屋になし」の精神。",
       "strategic_implication": "既存の大河ドラマや司馬遼太郎作品に親しんだ歴史ファン層に「井伊直弼や島津久光、一橋慶喜の新しい解釈が凄まじい」とアピールできる。"
     },
@@ -2803,26 +2835,26 @@
     {
       "vol_id": "VOL-13",
       "volume_number": "第13巻",
-      "release_date": "2026-12-22（予約受付中）",
-      "isbn": "978-4-06-545230-1",
-      "cover_character": "来島又兵衛 ＆ 久坂玄瑞",
+      "release_date": "2026-12-22（予約受付中・定価792円）",
+      "isbn": "978-4-06-545695-8",
+      "cover_character": "来島又兵衛 ＆ 久坂玄瑞（書影準備中）",
       "episodes_range": "第百五話〜第百十四話",
       "historical_era": "元治元年（1864）7月",
       "historical_events": "禁門の変 開戦前夜〜蛤御門激突（桂小五郎追跡劇、天王山布陣、来島又兵衛の進撃）",
-      "synopsis": "池田屋事件の報に激昂した長州藩の大軍が京へ進発！御所を守る会津・桑名、そして西郷吉之助・川路正之進率いる薩摩軍と激突する。来島又兵衛の猛進、桂小五郎と新選組の諜報戦、一橋慶喜の深謀遠慮が交錯する「禁門の変」開幕編（第1ラウンド〜第2ラウンド）を完全収録。",
-      "reader_reception": "2026年12月22日発売予定。帯惹句は「長州の義か、薩摩の実利か――京が燃える！」。第12巻発売からわずか4ヶ月のハイペース刊行にファン歓喜。"
+      "synopsis": "「8月18日の政変」で失った政治的地位の回復と藩主の冤罪を晴らすため、長州の大軍が京へ進発！戦乱を避けようと走る桂小五郎の政治工作（ラウンド1）から、来島又兵衛（鬼の来島）と薩摩・川路利良らが激突する総力戦（ラウンド2）へと突入する「禁門の変」開幕編を収録。",
+      "reader_reception": "2026年12月22日発売確定（ISBN: 978-4-06-545695-8 / 講談社モーニングKC）。第12巻発売からわずか4ヶ月のハイペース刊行に各オンライン書店で予約殺到。"
     },
     {
       "vol_id": "VOL-14-UNPUB",
       "volume_number": "単行本未収録（第14巻以降収録予定）",
       "release_date": "連載中（2027年春発売予定）",
       "isbn": "未定（モーニング連載分）",
-      "cover_character": "坂本龍馬 ＆ 西郷吉之助（予定）",
-      "episodes_range": "第百十五話〜第百二十九話（最新話）",
+      "cover_character": "坂本龍馬 ＆ 勝海舟（予定）",
+      "episodes_range": "第百十五話〜第百三十一話（最新話）",
       "historical_era": "元治元年（1864）7月〜秋",
-      "historical_events": "禁門の変 終幕（久坂玄瑞の自刃・どんど焼け）、イッキ討ち、坂本龍馬再登場と薩長胎動、第一次長州征討前夜",
-      "synopsis": "激闘の蛤御門、鷹司邸での久坂玄瑞の壮絶な最期、京都市街を焼き尽くす「どんど焼け」を経て「禁門の変」が終幕。幕府から長州追討令が出る中、神戸海軍操練所の坂本龍馬が薩摩藩・西郷吉之助と接触を開始。血を流さぬ決着を模索する男たちの新たな謀略が胎動する。",
-      "reader_reception": "全22話に及ぶ禁門の変の完結と、第128話「坂本龍馬という男」での坂本龍馬本格再登場がXで大反響。「第1話冒頭の大政奉還コントがいよいよ本筋に繋がってきた」と期待が最高潮に。"
+      "historical_events": "禁門の変 終幕（久坂玄瑞の自刃・どんど焼け）、イッキ討ち、坂本龍馬・勝海舟の登場、手と眼、極秘命令（第一次長州征討）",
+      "synopsis": "激闘の蛤御門、鷹司邸での久坂玄瑞の壮絶な最期を経て「禁門の変」が終幕。第128話「坂本龍馬という男」・第129話「勝海舟という男」で幕末の両雄が立て続けにクローズアップされ、西郷・大久保・川路の「手と眼」となる情報網と「極秘命令」が動き出す。",
+      "reader_reception": "全22話に及ぶ禁門の変の完結に続き、坂本龍馬と勝海舟という歴史上の大スターが泰三子独自の「生々しい人間味」で描かれ、2026年11月〜12月にかけてSNS・コミックDAYSで熱狂的な反響が続いている。"
     },
     {
       "vol_id": "VOL-SPINOFF",
@@ -3744,9 +3776,23 @@
     {
       "ep_num": 129,
       "episode_label": "第百二十九話",
-      "subtitle": "大海の胎動",
+      "subtitle": "勝海舟という男",
       "volume": "未収録（14巻予定）",
-      "historical_context": "第一次長州征討を命じる幕府と、西郷吉之助・大久保一蔵・川路正之進の次なる策略（2026年11月19日最新話）"
+      "historical_context": "神戸海軍操練所・勝海舟（麟太郎）と西郷吉之助の対面、幕府の限界と第一次長州征討への策謀（2026年11月26日配信）"
+    },
+    {
+      "ep_num": 130,
+      "episode_label": "第百三十話",
+      "subtitle": "手と眼",
+      "volume": "未収録（14巻予定）",
+      "historical_context": "西郷の右腕・手足として暗躍する川路正之進と大久保一蔵の情報網、京・大坂の権謀術数（2026年12月3日配信）"
+    },
+    {
+      "ep_num": 131,
+      "episode_label": "第百三十一話",
+      "subtitle": "極秘命令",
+      "volume": "未収録（14巻予定）",
+      "historical_context": "長州藩への無血開城・第一次長州征討の裏で下される極秘任務と新時代の胎動（2026年12月10日最新配信）"
     }
   ],
   "historical_events": [
@@ -3824,12 +3870,12 @@
     },
     {
       "event_id": "HIST-09",
-      "event_name": "禁門の変の終幕・京の大火と坂本龍馬の薩長接近（第一次長州征討前夜）",
+      "event_name": "禁門の変の終幕・坂本龍馬＆勝海舟との邂逅と第一次長州征討（極秘命令）",
       "year": "元治元年（1864）7月〜秋",
-      "volumes": "未収録第14巻相当（第115〜129話最新連載）",
-      "textbook_view": "蛤御門での長州軍敗退、鷹司邸での久坂玄瑞自刃、真木和泉の天王山自刃により禁門の変が終結。幕府は長州追討令を発令（第一次長州征討）。一方で勝海舟・坂本龍馬ら海軍操練所組が薩摩藩（西郷隆盛）と急接近し、将来の薩長融和への道筋が芽生える。",
-      "dandawn_interpretation": "全22話に及ぶ禁門の変編が第126話「終幕」で完結。戦いの虚しさと京都市街の惨状（どんど焼け）を警察・治安の視点から泥臭く描き、第128話「坂本龍馬という男」で坂本龍馬が超個性的な怪人物として本格再登場。第1話の大政奉還コントの伏線を回収しながら、西郷・大久保・川路による「血を流さずに長州問題を片付ける」超高度外交戦へと突入する。",
-      "key_characters": "坂本龍馬、勝麟太郎（勝海舟）、西郷吉之助、大久保一蔵、川路正之進、中村半次郎、桂小五郎"
+      "volumes": "未収録第14巻相当（第115〜131話最新連載）",
+      "textbook_view": "蛤御門での長州軍敗退、鷹司邸での久坂玄瑞自刃により禁門の変が終結。幕府は第一次長州征討を発令するが、征長総督府参謀となった西郷隆盛は勝海舟の献策を受け入れ、無血での和平交渉を進める。一方、勝海舟の門下・坂本龍馬は薩摩藩との結びつきを強めていく。",
+      "dandawn_interpretation": "全22話に及ぶ禁門の変編が第126話「終幕」で完結した後、第128話「坂本龍馬という男」・第129話「勝海舟という男」で幕末の二大スターを既存イメージを覆す生々しく怪しげな人間味で描写。第130話「手と眼」・第131話「極秘命令」では西郷のインテリジェンス機関として動く川路と大久保の連携が描かれ、物語は薩長同盟・大政奉還へと向かう新たな局面へ突入した。",
+      "key_characters": "坂本龍馬、勝海舟（麟太郎）、西郷吉之助、大久保一蔵、川路正之進、中村半次郎、桂小五郎"
     }
   ],
   "media_and_interviews": [
@@ -7644,21 +7690,84 @@
       "release_date": "2026-11-19",
       "year_month": "2026-11",
       "morning_issue": "2026年50号",
-      "pub_status": "🟢 本編掲載",
-      "episode_label": "第百二十九話",
-      "episode_or_hiatus_detail": "第百二十九話「大海の胎動」（第一次長州征討を命じる幕府と、西郷吉之助・大久保一蔵・川路正之進の次なる策略（2026年11月19日最新話））",
+      "pub_status": "🟡 休載（取材・単行本作業・休載イラスト）",
+      "episode_label": "本誌休載",
+      "episode_or_hiatus_detail": "第128話「坂本龍馬という男」掲載後の調整・第129話「勝海舟という男」準備休載（Xバズ余韻＆描き下ろし休載イラスト公開）",
       "story_arc": "ARC-14: 第14巻収録予定・第一次長州征討＆坂本龍馬編",
-      "major_catalyst": "🔥 最新話・第129話「大海の胎動」掲載",
-      "total_heat_score": 93,
-      "sns_x_heat": 94,
-      "review_media_heat": 91,
-      "estimated_x_mentions": 10356,
-      "estimated_review_mentions": 217,
-      "total_mentions": 11460,
-      "cumulative_mentions": 1423315,
+      "major_catalyst": "第129話準備＆龍馬バズ余韻休載",
+      "total_heat_score": 74,
+      "sns_x_heat": 78,
+      "review_media_heat": 68,
+      "estimated_x_mentions": 2224,
+      "estimated_review_mentions": 69,
+      "total_mentions": 2569,
+      "cumulative_mentions": 1414424,
       "matched_evidence_count": 0,
       "matched_evidence_ids": "なし",
-      "heat_and_hiatus_analysis": "第一次長州征討を命じる幕府と、西郷吉之助・大久保一蔵・川路正之進が描く「血を流さぬ決着」への新章突入。 ／ 【本誌通常掲載】第百二十九話「大海の胎動」（第一次長州征討を命じる幕府と、西郷吉之助・大久保一蔵・川路正之進の次なる策略（2026年11月19日最新話））。"
+      "heat_and_hiatus_analysis": "第128話「坂本龍馬という男」の余韻と考察がXで続く中の調整休載。 ／ 【計画休載＆熱量維持】第128話「坂本龍馬という男」掲載後の調整・第129話「勝海舟という男」準備休載（Xバズ余韻＆描き下ろし休載イラスト公開）"
+    },
+    {
+      "week_id": "W181",
+      "release_date": "2026-11-26",
+      "year_month": "2026-11",
+      "morning_issue": "2026年51号",
+      "pub_status": "🟢 本編掲載",
+      "episode_label": "第百二十九話",
+      "episode_or_hiatus_detail": "第百二十九話「勝海舟という男」（神戸海軍操練所・勝海舟（麟太郎）と西郷吉之助の対面、幕府の限界と第一次長州征討への策謀（2026年11月26日配信））",
+      "story_arc": "ARC-14: 第14巻収録予定・第一次長州征討＆坂本龍馬編",
+      "major_catalyst": "🔥 第129話「勝海舟という男」配信（Xトレンド入り）",
+      "total_heat_score": 96,
+      "sns_x_heat": 97,
+      "review_media_heat": 93,
+      "estimated_x_mentions": 31800,
+      "estimated_review_mentions": 480,
+      "total_mentions": 34200,
+      "cumulative_mentions": 1448624,
+      "matched_evidence_count": 1,
+      "matched_evidence_ids": "SNS-X-046",
+      "heat_and_hiatus_analysis": "坂本龍馬に続き勝海舟が本格登場！記号的な英雄像を覆す生々しい人間味にXとコミックDAYSで絶賛の嵐。 ／ 【🔥休載明け本編再開スパイク】第百二十九話「勝海舟という男」（神戸海軍操練所・勝海舟（麟太郎）と西郷吉之助の対面、幕府の限界と第一次長州征討への策謀（2026年11月26日配信））。休載明けを待っていた本誌リアタイ勢・DAYS勢のコメントが木曜0時直後から急増。"
+    },
+    {
+      "week_id": "W182",
+      "release_date": "2026-12-03",
+      "year_month": "2026-12",
+      "morning_issue": "2026年52号",
+      "pub_status": "🟢 本編掲載",
+      "episode_label": "第百三十話",
+      "episode_or_hiatus_detail": "第百三十話「手と眼」（西郷の右腕・手足として暗躍する川路正之進と大久保一蔵の情報網、京・大坂の権謀術数（2026年12月3日配信））",
+      "story_arc": "ARC-14: 第14巻収録予定・第一次長州征討＆坂本龍馬編",
+      "major_catalyst": "第130話「手と眼」配信＆第13巻書誌確定",
+      "total_heat_score": 90,
+      "sns_x_heat": 91,
+      "review_media_heat": 88,
+      "estimated_x_mentions": 10634,
+      "estimated_review_mentions": 218,
+      "total_mentions": 11744,
+      "cumulative_mentions": 1460368,
+      "matched_evidence_count": 1,
+      "matched_evidence_ids": "MEDIA-PUB-015",
+      "heat_and_hiatus_analysis": "西郷の「手と眼」として暗躍する川路たちの警察的インテリジェンス描写が好評。12/22発売・第13巻のISBN(978-4-06-545695-8)も確定。 ／ 【本誌通常掲載】第百三十話「手と眼」（西郷の右腕・手足として暗躍する川路正之進と大久保一蔵の情報網、京・大坂の権謀術数（2026年12月3日配信））。"
+    },
+    {
+      "week_id": "W183",
+      "release_date": "2026-12-10",
+      "year_month": "2026-12",
+      "morning_issue": "2026年52号",
+      "pub_status": "🟢 本編掲載",
+      "episode_label": "第百三十一話",
+      "episode_or_hiatus_detail": "第百三十一話「極秘命令」（長州藩への無血開城・第一次長州征討の裏で下される極秘任務と新時代の胎動（2026年12月10日最新配信））",
+      "story_arc": "ARC-14: 第14巻収録予定・第一次長州征討＆坂本龍馬編",
+      "major_catalyst": "🔥 最新話・第131話「極秘命令」掲載（モーニング2027年2・3合併号）",
+      "total_heat_score": 94,
+      "sns_x_heat": 95,
+      "review_media_heat": 92,
+      "estimated_x_mentions": 28500,
+      "estimated_review_mentions": 420,
+      "total_mentions": 30800,
+      "cumulative_mentions": 1491168,
+      "matched_evidence_count": 0,
+      "matched_evidence_ids": "なし",
+      "heat_and_hiatus_analysis": "年末合併号でも休載なしで掲載！第一次長州征討の裏で下される極秘命令と、2週間後の第13巻発売への期待で熱量高止まり。 ／ 【本誌通常掲載】第百三十一話「極秘命令」（長州藩への無血開城・第一次長州征討の裏で下される極秘任務と新時代の胎動（2026年12月10日最新配信））。"
     }
   ],
   "period_heat_summary": [
@@ -7889,18 +7998,18 @@
     {
       "period_id": "P15",
       "story_arc": "ARC-14: 第14巻収録予定・第一次長州征討＆坂本龍馬編",
-      "date_range": "2026-11-05 〜 2026-11-19",
-      "total_weeks": 3,
-      "published_weeks": 3,
-      "hiatus_weeks": 0,
-      "hiatus_ratio": "0.0%",
-      "avg_total_heat": 88.3,
-      "avg_published_heat": 88.3,
-      "avg_hiatus_heat": 0.0,
-      "total_period_mentions": 55299,
-      "avg_weekly_mentions": 18433,
+      "date_range": "2026-11-05 〜 2026-12-10",
+      "total_weeks": 6,
+      "published_weeks": 5,
+      "hiatus_weeks": 1,
+      "hiatus_ratio": "16.7%",
+      "avg_total_heat": 87.7,
+      "avg_published_heat": 90.4,
+      "avg_hiatus_heat": 74.0,
+      "total_period_mentions": 123152,
+      "avg_weekly_mentions": 20525,
       "peak_heat_info": "98pt（2026-11-12：🔥 第128話「坂本龍馬という男」配信（Xトレンド入り））",
-      "period_analysis": "禁門の変直後の焦土と化した京で治安維持に奔走する川路の警察的視点と、第128話「坂本龍馬という男」での坂本龍馬本格再登場。第1話プロローグ（大政奉還）の伏線が回収され始める最新現在進行形アーク。"
+      "period_analysis": "禁門の変直後の焦土と化した京で治安維持に奔走する川路の警察的視点と、第128話「坂本龍馬という男」・第129話「勝海舟という男」での幕末両雄の登場、そして第130話「手と眼」・第131話「極秘命令」へと続く最新現在進行形アーク。"
     }
   ],
   "monthly_mention_summary": [
@@ -8481,16 +8590,30 @@
     {
       "year_month": "2026-11",
       "month_label": "2026年11月",
-      "weeks_count": 3,
+      "weeks_count": 4,
       "published_weeks": 3,
-      "hiatus_weeks": 0,
-      "monthly_total_mentions": 55299,
-      "monthly_x_mentions": 50897,
-      "monthly_review_mentions": 825,
-      "avg_weekly_mentions": 18433,
+      "hiatus_weeks": 1,
+      "monthly_total_mentions": 80608,
+      "monthly_x_mentions": 74565,
+      "monthly_review_mentions": 1157,
+      "avg_weekly_mentions": 20152,
       "peak_weekly_mentions": "39,200件（2026-11-12：🔥 第128話「坂本龍馬という男」配信（Xトレンド入り））",
-      "cumulative_monthly_mentions": 1423315,
-      "major_topics": "🔥 第128話「坂本龍馬という男」配信（Xトレンド入り）、🔥 最新話・第129話「大海の胎動」掲載"
+      "cumulative_monthly_mentions": 1448624,
+      "major_topics": "🔥 第128話「坂本龍馬という男」配信（Xトレンド入り）、第129話準備＆龍馬バズ余韻休載、🔥 第129話「勝海舟という男」配信（Xトレンド入り）"
+    },
+    {
+      "year_month": "2026-12",
+      "month_label": "2026年12月",
+      "weeks_count": 2,
+      "published_weeks": 2,
+      "hiatus_weeks": 0,
+      "monthly_total_mentions": 42544,
+      "monthly_x_mentions": 39134,
+      "monthly_review_mentions": 638,
+      "avg_weekly_mentions": 21272,
+      "peak_weekly_mentions": "30,800件（2026-12-10：🔥 最新話・第131話「極秘命令」掲載（モーニング2027年2・3合併号））",
+      "cumulative_monthly_mentions": 1491168,
+      "major_topics": "第130話「手と眼」配信＆第13巻書誌確定、🔥 最新話・第131話「極秘命令」掲載（モーニング2027年2・3合併号）"
     }
   ],
   "reader_personas": [

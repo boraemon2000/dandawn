@@ -576,15 +576,29 @@
   {
     "year_month": "2026-11",
     "month_label": "2026年11月",
-    "weeks_count": 3,
+    "weeks_count": 4,
     "published_weeks": 3,
-    "hiatus_weeks": 0,
-    "monthly_total_mentions": 55299,
-    "monthly_x_mentions": 50897,
-    "monthly_review_mentions": 825,
-    "avg_weekly_mentions": 18433,
+    "hiatus_weeks": 1,
+    "monthly_total_mentions": 80608,
+    "monthly_x_mentions": 74565,
+    "monthly_review_mentions": 1157,
+    "avg_weekly_mentions": 20152,
     "peak_weekly_mentions": "39,200件（2026-11-12：🔥 第128話「坂本龍馬という男」配信（Xトレンド入り））",
-    "cumulative_monthly_mentions": 1423315,
-    "major_topics": "🔥 第128話「坂本龍馬という男」配信（Xトレンド入り）、🔥 最新話・第129話「大海の胎動」掲載"
+    "cumulative_monthly_mentions": 1448624,
+    "major_topics": "🔥 第128話「坂本龍馬という男」配信（Xトレンド入り）、第129話準備＆龍馬バズ余韻休載、🔥 第129話「勝海舟という男」配信（Xトレンド入り）"
+  },
+  {
+    "year_month": "2026-12",
+    "month_label": "2026年12月",
+    "weeks_count": 2,
+    "published_weeks": 2,
+    "hiatus_weeks": 0,
+    "monthly_total_mentions": 42544,
+    "monthly_x_mentions": 39134,
+    "monthly_review_mentions": 638,
+    "avg_weekly_mentions": 21272,
+    "peak_weekly_mentions": "30,800件（2026-12-10：🔥 最新話・第131話「極秘命令」掲載（モーニング2027年2・3合併号））",
+    "cumulative_monthly_mentions": 1491168,
+    "major_topics": "第130話「手と眼」配信＆第13巻書誌確定、🔥 最新話・第131話「極秘命令」掲載（モーニング2027年2・3合併号）"
   }
 ]

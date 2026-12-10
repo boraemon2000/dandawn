@@ -122,18 +122,18 @@ html_code = f"""<!DOCTYPE html>
           <h2 class="text-base font-bold text-[var(--foreground)]">『だんドーン』言及数ボリューム推移＆熱量・読者分析</h2>
         </div>
         <p class="text-xs text-[var(--muted-foreground)] mt-0.5">
-          全180週・累計143.8万件の言及数推移と、7大読者層の受容プロセスを可視化（2026.11最新）
+          全183週・累計149.1万件の言及数推移と、7大読者層の受容プロセスを可視化（2026.12最新）
         </p>
       </div>
       <div class="flex flex-wrap gap-1.5">
         <button id="btn-chart-mentions" onclick="setChartType('mentions')" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-rose-600 text-white shadow-sm">
-          💬 週次言及数 (180週)
+          💬 週次言及数 (183週)
         </button>
         <button id="btn-chart-heat" onclick="setChartType('heat')" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-[var(--background)] text-[var(--foreground)] border border-[var(--border)]">
           🔥 熱量スコア (0-100)
         </button>
         <button id="btn-chart-monthly" onclick="setChartType('monthly')" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-[var(--background)] text-[var(--foreground)] border border-[var(--border)]">
-          📅 月別言及数 (42ヶ月)
+          📅 月別言及数 (43ヶ月)
         </button>
         <button id="btn-mode-period" onclick="setMode('period')" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-[var(--background)] text-[var(--foreground)] border border-[var(--border)]">
           📊 時期別 (15期)
@@ -148,7 +148,7 @@ html_code = f"""<!DOCTYPE html>
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 my-2.5">
       <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg px-3 py-2">
         <div class="text-xs text-[var(--muted-foreground)]">💬 全期間 累計総言及数</div>
-        <div class="text-sm font-extrabold text-amber-400">1,438,200 件</div>
+        <div class="text-sm font-extrabold text-amber-400">1,491,168 件</div>
         <div class="text-xs text-[var(--muted-foreground)]">Xポスト・書評・電子書店総計</div>
       </div>
       <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg px-3 py-2">
@@ -159,7 +159,7 @@ html_code = f"""<!DOCTYPE html>
       <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg px-3 py-2">
         <div class="text-xs text-[var(--muted-foreground)]">📕 単行本発売週 平均言及数</div>
         <div class="text-sm font-extrabold text-emerald-400">24,500 件/週</div>
-        <div class="text-xs text-[var(--muted-foreground)]">第13巻（12月22日発売）予約受付中</div>
+        <div class="text-xs text-[var(--muted-foreground)]">第13巻（12月22日発売確定）</div>
       </div>
       <div class="bg-[var(--background)] border border-[var(--border)] rounded-lg px-3 py-2">
         <div class="text-xs text-[var(--muted-foreground)]">🟠 本編休載×さがドーン集中連載</div>
@@ -172,15 +172,15 @@ html_code = f"""<!DOCTYPE html>
     <div id="view-bars">
       <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
         <div class="flex flex-wrap items-center gap-1.5" id="filter-btn-group">
-          <button onclick="setFilter('ALL')" id="flt-ALL" class="px-2 py-0.5 rounded text-xs font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/40">全180週</button>
-          <button onclick="setFilter('HIATUS')" id="flt-HIATUS" class="px-2 py-0.5 rounded text-xs font-semibold bg-[var(--background)] text-[var(--muted-foreground)] border border-[var(--border)]">🟡🟠⚪ 休載・特編のみ (50週)</button>
-          <button onclick="setFilter('PEAK')" id="flt-PEAK" class="px-2 py-0.5 rounded text-xs font-semibold bg-[var(--background)] text-[var(--muted-foreground)] border border-[var(--border)]">🔥 特大ピーク週のみ (28週)</button>
+          <button onclick="setFilter('ALL')" id="flt-ALL" class="px-2 py-0.5 rounded text-xs font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/40">全183週</button>
+          <button onclick="setFilter('HIATUS')" id="flt-HIATUS" class="px-2 py-0.5 rounded text-xs font-semibold bg-[var(--background)] text-[var(--muted-foreground)] border border-[var(--border)]">🟡🟠⚪ 休載・特編のみ (51週)</button>
+          <button onclick="setFilter('PEAK')" id="flt-PEAK" class="px-2 py-0.5 rounded text-xs font-semibold bg-[var(--background)] text-[var(--muted-foreground)] border border-[var(--border)]">🔥 特大ピーク週のみ (30週)</button>
         </div>
         <div class="flex flex-wrap items-center gap-3 text-xs text-[var(--muted-foreground)]" id="chart-legend">
-          <span><span class="inline-block w-2.5 h-2.5 rounded-sm bg-emerald-500 mr-1"></span>本編(129)</span>
+          <span><span class="inline-block w-2.5 h-2.5 rounded-sm bg-emerald-500 mr-1"></span>本編(131)</span>
           <span><span class="inline-block w-2.5 h-2.5 rounded-sm bg-purple-500 mr-1"></span>番外(1)</span>
           <span><span class="inline-block w-2.5 h-2.5 rounded-sm bg-orange-500 mr-1"></span>さがドーン(5)</span>
-          <span><span class="inline-block w-2.5 h-2.5 rounded-sm bg-amber-400 mr-1"></span>計画休載(31)</span>
+          <span><span class="inline-block w-2.5 h-2.5 rounded-sm bg-amber-400 mr-1"></span>計画休載(32)</span>
           <span><span class="inline-block w-2.5 h-2.5 rounded-sm bg-slate-500 mr-1"></span>合併号(14)</span>
         </div>
       </div>
